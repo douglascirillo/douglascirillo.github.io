@@ -39,6 +39,7 @@
 <link rel="me" href="https://douglascirillo.substack.com" />
 <link rel="me" href="https://x.com/DouglasCirillo" />
 <link rel="preload" href="/assets/fonts/publicsans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts.css">
 
 <style>
@@ -74,7 +75,7 @@
     margin:0;
     background:var(--bg);
     color:var(--ink);
-    font-family:"Public Sans", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    font-family:"Public Sans", "Public Sans Fallback", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
     font-size:17px;
     line-height:1.65;
     -webkit-font-smoothing:antialiased;
@@ -92,7 +93,7 @@
     .meta span:first-child::before{display:inline-block}
   }
   h1{
-    font-family:"Newsreader", Georgia, serif;
+    font-family:"Newsreader", "Newsreader Fallback", Georgia, serif;
     font-weight:500;
     font-size:clamp(44px, 8vw, 68px);
     line-height:.95;
@@ -100,7 +101,7 @@
     margin:44px 0 14px;
   }
   .role{
-    font-family:"Newsreader", Georgia, serif;
+    font-family:"Newsreader", "Newsreader Fallback", Georgia, serif;
     font-style:italic;
     font-weight:400;
     font-size:clamp(20px, 3.2vw, 25px);
@@ -134,7 +135,7 @@
   section{padding:52px 0 0}
   .section-head{display:flex; align-items:baseline; gap:16px; margin-bottom:22px}
   .section-head h2{
-    font-family:"Newsreader", Georgia, serif;
+    font-family:"Newsreader", "Newsreader Fallback", Georgia, serif;
     font-weight:500; font-size:28px; line-height:1.1; letter-spacing:-.01em; margin:0; white-space:nowrap;
   }
   .section-head::after{content:""; flex:1; height:1px; background:var(--line); transform:translateY(-4px)}
@@ -172,7 +173,7 @@
   }
   @media (min-width:640px){ .writing-box{padding:30px 30px 26px} }
   .writing-box h3{
-    font-family:"Newsreader", Georgia, serif;
+    font-family:"Newsreader", "Newsreader Fallback", Georgia, serif;
     font-size:24px; font-weight:500; line-height:1.2; margin:0 0 8px; letter-spacing:-.01em;
   }
   .writing-box h3 em{font-style:italic}
@@ -227,7 +228,7 @@
   .share [hidden]{display:none}
   :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
-  .p-name{font-family:"Newsreader", Georgia, serif;font-weight:500;font-size:clamp(44px, 8vw, 68px);line-height:.95}
+  .p-name{font-family:"Newsreader", "Newsreader Fallback", Georgia, serif;font-weight:500;font-size:clamp(44px, 8vw, 68px);line-height:.95}
 
   /* shell (sidebar build: one pattern, docked or hidden) */
   :root{--shell-bar-h:44px;--shell-side-w:280px}
@@ -237,13 +238,13 @@
   .shell-bar{position:sticky;top:0;z-index:940;background:var(--bg);border-bottom:1px solid var(--line)}
   .shell-bar-in{max-width:760px;margin:0 auto;padding:0 24px;height:var(--shell-bar-h);display:flex;align-items:center;gap:14px}
   @media (min-width:860px){.shell-bar-in{max-width:780px;padding:0 32px}}
-  .shell-brand{font-family:"Newsreader", Georgia, serif;font-size:19px;font-weight:600;color:var(--ink);text-decoration:none;white-space:nowrap}
+  .shell-brand{font-family:"Newsreader", "Newsreader Fallback", Georgia, serif;font-size:19px;font-weight:600;color:var(--ink);text-decoration:none;white-space:nowrap}
   .shell-trigger{display:none}
   .shell-nav{max-width:760px;margin:0 auto;padding:12px 24px 16px}
   @media (min-width:860px){.shell-nav{max-width:780px;padding-left:32px;padding-right:32px}}
   .shell-head{display:none}
   .shell-id{margin:0}
-  .shell-id-name{display:block;font-family:"Newsreader", Georgia, serif;font-size:19px;font-weight:600;color:var(--ink);text-decoration:none;white-space:nowrap}
+  .shell-id-name{display:block;font-family:"Newsreader", "Newsreader Fallback", Georgia, serif;font-size:19px;font-weight:600;color:var(--ink);text-decoration:none;white-space:nowrap}
   .shell-id-role{display:block;font-size:13px;color:var(--muted)}
   .shell-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:2px}
   .shell-list a{font-size:14.5px;font-weight:500;color:var(--muted);text-decoration:none;padding:8px 10px;min-height:44px;display:inline-flex;align-items:center;border-radius:6px;white-space:nowrap}
@@ -323,6 +324,8 @@
   .cp-dock .dc-ledger-gate--band{border-top:none}
   .cp-consent:empty{display:none}
   .cp-consent{flex:none}
+  html[data-botcls] #control-plane > .cp-composer{min-height:82px}
+  #control-plane .explore{margin:0}
   .cp-dock .cp-consent{max-height:calc(var(--cp-dock-cap,40dvh)*0.4);overflow-y:auto}
   .cp-dock-bar{flex:none;padding-bottom:env(safe-area-inset-bottom)}
   .cp-dock .explore{position:static;margin:0;padding:6px 0 2px;border:none;border-radius:0}
@@ -1087,14 +1090,14 @@
 </script>
 <style>
 .intents{padding:44px 0 4px}
-.intents h2{font-family:"Newsreader", Georgia, serif;font-weight:500;font-size:28px;letter-spacing:-.01em;margin:0 0 18px}
+.intents h2{font-family:"Newsreader", "Newsreader Fallback", Georgia, serif;font-weight:500;font-size:28px;letter-spacing:-.01em;margin:0 0 18px}
 .intent-btns{display:flex;flex-wrap:wrap;gap:8px}
 .intent-btn{font:inherit;font-size:14.5px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink);cursor:pointer;text-align:left}
 .intent-btn:hover{background:var(--accent-light)}
 .intent-btn[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
 @media (prefers-color-scheme: dark){.intent-btn[aria-pressed="true"]{color:#101512}}
 .composition{margin-top:20px;padding:20px;border:1px solid var(--line);border-radius:10px}
-.composition-h{font-family:"Newsreader", Georgia, serif;font-weight:500;font-size:22px;margin:0 0 14px}
+.composition-h{font-family:"Newsreader", "Newsreader Fallback", Georgia, serif;font-weight:500;font-size:22px;margin:0 0 14px}
 .composition section{margin:0 0 14px}
 .composition p{margin:0 0 10px;line-height:1.55}
 .composition-note{font-size:13.5px;color:var(--muted)}
@@ -1144,7 +1147,7 @@
 
     <p class="fade p-name" itemprop="name">Douglas Cirillo</p>
     <p class="role fade fade-1" itemprop="jobTitle">Head of Digital Experience and Growth</p>
-    <div class="meta fade fade-1" aria-label="Location and focus">
+    <div class="meta" aria-label="Location and focus">
       <span>Greater Philadelphia</span>
       <span>Vanguard, since February 2026</span>
       <span>Digital, data, and growth</span>
@@ -1175,7 +1178,7 @@
   </footer>
   <script src="/assets/surface.js?v=20261124-1"></script>
 <script src="/assets/ledger.js?v=20261124-1"></script>
-<script src="/assets/ask.js?v=20261124-1"></script>
+<script src="/assets/ask.js?v=20261129-1"></script>
 <script src="/assets/compose.js?v=20261124-1" defer></script>
 <script src="/assets/experiences.js?v=20261124-1"></script>
 </body>
