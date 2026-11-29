@@ -336,7 +336,7 @@ bar.className = "explore";
 bar.id = "ask-h";
 bar.innerHTML = '<textarea id="explore-q" rows="1" maxlength="300" autocomplete="off" enterkeyhint="send" aria-label="Search the record or ask a question"></textarea>' + '<div class="explore-panel" id="explore-panel" hidden></div>' + '<div class="explore-answer" id="explore-answer" hidden></div>';
 var dockMount = document.getElementById("cp-composer");
-if (dockMount && document.getElementById("cp-dock")) {
+if (dockMount) {
 dockMount.appendChild(bar);
 } else {
 main.insertBefore(bar, main.firstChild);
