@@ -38,6 +38,7 @@
 <link rel="me" href="https://douglascirillo.substack.com" />
 <link rel="me" href="https://x.com/DouglasCirillo" />
 <link rel="preload" href="/assets/fonts/publicsans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts.css">
 <script type="application/ld+json">
 {
@@ -159,7 +160,7 @@
     margin:0;
     background:var(--bg);
     color:var(--ink);
-    font-family:"Public Sans", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    font-family:"Public Sans", "Public Sans Fallback", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
     font-size:17px;
     line-height:1.65;
     -webkit-font-smoothing:antialiased;
@@ -177,7 +178,7 @@
     .meta span:first-child::before{display:inline-block}
   }
   h1{
-    font-family:"Newsreader", Georgia, serif;
+    font-family:"Newsreader", "Newsreader Fallback", Georgia, serif;
     font-weight:500;
     font-size:clamp(44px, 8vw, 68px);
     line-height:.95;
@@ -185,7 +186,7 @@
     margin:44px 0 14px;
   }
   .role{
-    font-family:"Newsreader", Georgia, serif;
+    font-family:"Newsreader", "Newsreader Fallback", Georgia, serif;
     font-style:italic;
     font-weight:400;
     font-size:clamp(20px, 3.2vw, 25px);
@@ -219,7 +220,7 @@
   section{padding:52px 0 0}
   .section-head{display:flex; align-items:baseline; gap:16px; margin-bottom:22px}
   .section-head h2{
-    font-family:"Newsreader", Georgia, serif;
+    font-family:"Newsreader", "Newsreader Fallback", Georgia, serif;
     font-weight:500; font-size:28px; line-height:1.1; letter-spacing:-.01em; margin:0; white-space:nowrap;
   }
   .section-head::after{content:""; flex:1; height:1px; background:var(--line); transform:translateY(-4px)}
@@ -257,7 +258,7 @@
   }
   @media (min-width:640px){ .writing-box{padding:30px 30px 26px} }
   .writing-box h3{
-    font-family:"Newsreader", Georgia, serif;
+    font-family:"Newsreader", "Newsreader Fallback", Georgia, serif;
     font-size:24px; font-weight:500; line-height:1.2; margin:0 0 8px; letter-spacing:-.01em;
   }
   .writing-box h3 em{font-style:italic}
@@ -302,6 +303,7 @@
   @media (prefers-reduced-motion: reduce){
     .fade{animation:none}
     html{scroll-behavior:auto}
+    .hub-card{transition:none !important}
   }
 
 .hub-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0 22px}
@@ -314,7 +316,7 @@ a.hub-card{display:flex;flex-direction:column;height:100%;text-decoration:none;c
 .hub-body{display:flex;flex-direction:column;gap:5px;padding:14px 16px 16px}
 .hub-meta{display:flex;gap:8px;align-items:center;font-size:11.5px;color:var(--muted)}
 .hub-tag{letter-spacing:.04em;text-transform:uppercase;border:1px solid var(--line);border-radius:4px;padding:0 5px;font-weight:600}
-.hub-title{font-family:"Newsreader", Georgia, serif;font-size:20px;font-weight:600;line-height:1.25;color:var(--ink)}
+.hub-title{font-family:"Newsreader", "Newsreader Fallback", Georgia, serif;font-size:20px;font-weight:600;line-height:1.25;color:var(--ink)}
 .hub-role{font-size:13px;color:var(--muted)}
 .hub-sum{font-size:14.5px;line-height:1.5;color:var(--ink-2)}
 .hub-sum p{margin:0;font-size:15px;line-height:1.6;color:var(--ink-2)}
@@ -323,7 +325,7 @@ a.hub-card{display:flex;flex-direction:column;height:100%;text-decoration:none;c
 
 .employer{padding:24px 0 28px;border-top:1px solid var(--line)}
 .employer:first-of-type{border-top:none;padding-top:6px}
-.emp-org{font-family:"Newsreader", Georgia, serif;font-size:25px;font-weight:600;margin:0 0 2px;color:var(--ink)}
+.emp-org{font-family:"Newsreader", "Newsreader Fallback", Georgia, serif;font-size:25px;font-weight:600;margin:0 0 2px;color:var(--ink)}
 .emp-role{font-size:13.5px;color:var(--muted);margin:0 0 10px}
 .emp-ctx{font-size:15.5px;line-height:1.6;color:var(--ink-2);max-width:70ch;margin:0 0 12px}
 .proofpoints{list-style:none;margin:0 0 4px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:5px 28px}
@@ -350,13 +352,13 @@ a.hub-card{display:flex;flex-direction:column;height:100%;text-decoration:none;c
   .shell-bar{position:sticky;top:0;z-index:940;background:var(--bg);border-bottom:1px solid var(--line)}
   .shell-bar-in{max-width:760px;margin:0 auto;padding:0 24px;height:var(--shell-bar-h);display:flex;align-items:center;gap:14px}
   @media (min-width:860px){.shell-bar-in{max-width:780px;padding:0 32px}}
-  .shell-brand{font-family:"Newsreader", Georgia, serif;font-size:19px;font-weight:600;color:var(--ink);text-decoration:none;white-space:nowrap}
+  .shell-brand{font-family:"Newsreader", "Newsreader Fallback", Georgia, serif;font-size:19px;font-weight:600;color:var(--ink);text-decoration:none;white-space:nowrap}
   .shell-trigger{display:none}
   .shell-nav{max-width:760px;margin:0 auto;padding:12px 24px 16px}
   @media (min-width:860px){.shell-nav{max-width:780px;padding-left:32px;padding-right:32px}}
   .shell-head{display:none}
   .shell-id{margin:0}
-  .shell-id-name{display:block;font-family:"Newsreader", Georgia, serif;font-size:19px;font-weight:600;color:var(--ink);text-decoration:none;white-space:nowrap}
+  .shell-id-name{display:block;font-family:"Newsreader", "Newsreader Fallback", Georgia, serif;font-size:19px;font-weight:600;color:var(--ink);text-decoration:none;white-space:nowrap}
   .shell-id-role{display:block;font-size:13px;color:var(--muted)}
   .shell-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:2px}
   .shell-list a{font-size:14.5px;font-weight:500;color:var(--muted);text-decoration:none;padding:8px 10px;min-height:44px;display:inline-flex;align-items:center;border-radius:6px;white-space:nowrap}
@@ -436,6 +438,8 @@ a.hub-card{display:flex;flex-direction:column;height:100%;text-decoration:none;c
   .cp-dock .dc-ledger-gate--band{border-top:none}
   .cp-consent:empty{display:none}
   .cp-consent{flex:none}
+  html[data-botcls] #control-plane > .cp-composer{min-height:82px}
+  #control-plane .explore{margin:0}
   .cp-dock .cp-consent{max-height:calc(var(--cp-dock-cap,40dvh)*0.4);overflow-y:auto}
   .cp-dock-bar{flex:none;padding-bottom:env(safe-area-inset-bottom)}
   .cp-dock .explore{position:static;margin:0;padding:6px 0 2px;border:none;border-radius:0}
@@ -1171,7 +1175,7 @@ a.hub-card{display:flex;flex-direction:column;height:100%;text-decoration:none;c
 .entry-divider{display:flex;align-items:center;gap:12px;margin:18px 0 12px;color:var(--muted);font-size:13px}
 .entry-divider::before,.entry-divider::after{content:"";flex:1;border-top:1px solid var(--line)}
 .composition{margin-top:10px;padding:8px 0 0;border:none;border-top:1px solid var(--line);border-radius:0}
-.composition-h{font-family:"Newsreader", Georgia, serif;font-weight:500;font-size:22px;margin:0 0 5px}
+.composition-h{font-family:"Newsreader", "Newsreader Fallback", Georgia, serif;font-weight:500;font-size:22px;margin:0 0 5px}
 .composition section{margin:0}
 .composition p{margin:0 0 4px;line-height:1.45}
 .intent-links{margin:2px 0 4px;font-size:15px}
@@ -1392,7 +1396,7 @@ a.hub-card{display:flex;flex-direction:column;height:100%;text-decoration:none;c
 </div>
 <script src="/assets/surface.js?v=20261124-1"></script>
 <script src="/assets/ledger.js?v=20261124-1"></script>
-<script src="/assets/ask.js?v=20261124-1"></script>
+<script src="/assets/ask.js?v=20261129-1"></script>
 <script src="/assets/compose.js?v=20261124-1" defer></script>
 <script src="/assets/experiences.js?v=20261124-1"></script>
 </body>
