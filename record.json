@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-18",
+  "generated": "2026-11-30",
   "owner": "Douglas Cirillo",
   "purpose": "Evidence registry for douglascirillo.com. The only grounding source for dynamic features. Every factual statement in any assembled or generated output must resolve to a record with status approved (or restricted, within its constraint). Numbers are inserted from this file by reference and are never model-written.",
   "records": [
@@ -278,6 +278,17 @@
       "constraint": "The case study headline ('the problem was the platform') is a simplification; use the equal-parts diagnosis in framework, interview, and generated contexts."
     },
     {
+      "id": "apfm-role",
+      "claim": "Douglas Cirillo was Vice President of Digital Product Management at A Place for Mom from 2020 to 2021.",
+      "class": "fact",
+      "source": "https://douglascirillo.com/case-studies/a-place-for-mom/",
+      "evidence": "Case study headline text: 'Douglas Cirillo was Vice President of Digital Product Management at A Place for Mom from 2020 to 2021.' The same title and dates appear in the registry contexts of apfm-share and apfm-rebuild-stack.",
+      "context": "A Place for Mom, 2020-2021",
+      "attribution": "As published",
+      "status": "approved",
+      "verified": "2026-11-29"
+    },
+    {
       "id": "msg-portfolio",
       "claim": "At Madison Square Garden, Douglas Cirillo ran the digital product function as one operating model across 29+ websites and 4+ native apps.",
       "class": "fact",
@@ -411,6 +422,30 @@
       "verified": "2026-11-14"
     },
     {
+      "id": "speaking-determination",
+      "claim": "In November 2026, Douglas Cirillo joined host Brian Sheehy on the Determination podcast for the episode 'Tell your story simply,' on distilling what you do into a story people can hire; the video and full transcript are published on the speaking page.",
+      "class": "fact",
+      "source": "https://douglascirillo.com/speaking/",
+      "anchor": "video-h",
+      "evidence": "Speaking page: 'Determination: Tell Your Story Simply. Douglas Cirillo joins host Brian Sheehy on Determination, on distilling what you do into a story people can hire... Watch and read the transcript.' Media section: 'Determination Podcast. \"Doug Cirillo | Tell your story simply,\" a conversation with host Brian Sheehy, published November 17, 2026.'",
+      "context": "Determination podcast, November 2026",
+      "attribution": "Guest",
+      "status": "approved",
+      "verified": "2026-11-29"
+    },
+    {
+      "id": "speaking-conductor",
+      "claim": "In April 2020, Douglas Cirillo joined Conductor's Search From Home webcast series from A Place for Mom, on using content, data and search to guide a company during Covid-19; the session is published on the speaking page.",
+      "class": "fact",
+      "source": "https://douglascirillo.com/speaking/",
+      "anchor": "video-h",
+      "evidence": "Speaking page: 'Conductor Search From Home: A Place for Mom. Douglas Cirillo joins Conductor's Search From Home series from A Place for Mom, on using content, data and search to guide a company during Covid-19. Watch the session.' Media section dates the appearance April 15, 2020.",
+      "context": "Conductor Search From Home, April 2020",
+      "attribution": "Guest",
+      "status": "approved",
+      "verified": "2026-11-29"
+    },
+    {
       "id": "principle-gates",
       "claim": "Gates, not prompts. A prompt is a request; a gate is a control.",
       "class": "principle",
@@ -445,6 +480,18 @@
       "attribution": "His rule",
       "status": "approved",
       "verified": "2026-11-14"
+    },
+    {
+      "id": "builder-os-definition",
+      "claim": "Builder OS is Douglas Cirillo's name for the order he works in, as published: people and data first, AI second, score kept in business currency. Its wins come from the layer he owns (the customer data foundation, the content model, the martech running on them, and the measurement discipline), not from whichever platform he happens to be renting that year.",
+      "class": "principle",
+      "source": "https://douglascirillo.com/scorecard/",
+      "anchor": "how-h",
+      "evidence": "Scorecard page: 'The scorecard follows the order I work in and have written about as Builder OS: people and data first, AI second, score kept in business currency.' Own Your Harness essay: 'That is my Builder OS in miniature... The wins never came from whichever platform we happened to be renting that year. They came from the layer we owned: the customer data foundation, the content model, the martech running on them, and the measurement discipline that tells you whether any of it worked.'",
+      "context": "Builder OS, as published",
+      "attribution": "Authored",
+      "status": "approved",
+      "verified": "2026-11-29"
     },
     {
       "id": "excluded-vanguard-outcomes",
@@ -812,6 +859,17 @@
       "attribution": "As published",
       "status": "approved",
       "verified": "2026-11-17"
+    },
+    {
+      "id": "writing-overview",
+      "claim": "Douglas Cirillo writes Observations from the Middle Seat, his Substack newsletter, collected in site editions on the writing page. The essays cover data foundations and customer data platforms, AI agents and how to govern them, experimentation, composable martech, search and AI discoverability, and the leadership side of digital work: alignment, prioritization, and building with people rather than for them.",
+      "class": "fact",
+      "source": "https://douglascirillo.com/writing/",
+      "evidence": "Writing page: 'Site editions of the essays from Observations from the Middle Seat, Douglas Cirillo's Substack.' The published edition list (16 essays) spans Data First AI Second and What a Customer Data Platform Actually Is (data foundations), Own Your Harness, Machines Talking to Machines, and When Every Screen Is Different (AI agents, governance, experimentation), Composable Is a Culture Not Just a Stack (composable martech), SEO GEO and AEO Are Just UX Done Right (discoverability), and Alignment Isn't a Meeting, Prioritization Is About Saying No, Build It With Them Not For Them, and The Hardest Part of Strategy Is Letting Go (leadership).",
+      "context": "Writing, Observations from the Middle Seat",
+      "attribution": "Authored",
+      "status": "approved",
+      "verified": "2026-11-29"
     },
     {
       "id": "position-own-your-harness",
@@ -1326,6 +1384,18 @@
       "attribution": "Directed",
       "status": "approved",
       "verified": "2026-11-18"
+    },
+    {
+      "id": "travel-industry",
+      "claim": "Douglas Cirillo's travel-industry work covers two engagements: Lindblad Expeditions - National Geographic, where he led digital product and the replatform, and Play Airlines, a Gangverk-era airline client whose stack included Twilio Segment, Databricks, Braze, Mixpanel, AB Tasty, and Freshworks.",
+      "class": "fact",
+      "source": "https://douglascirillo.com/practice/composable-martech-and-customer-data/",
+      "anchor": "platforms-h",
+      "evidence": "Practice page stack table lists Play Airlines (Gangverk-era client work) under Twilio Segment (customer data platform), Databricks (data foundation), Mixpanel (product analytics), AB Tasty (experimentation), Braze (customer engagement), and Freshworks (customer service tooling); the six stack-*-play records state the same stack. The Lindblad Expeditions - National Geographic case study carries his digital product leadership and the replatform.",
+      "context": "Travel industry: Lindblad Expeditions - National Geographic; Play Airlines",
+      "attribution": "As published",
+      "status": "approved",
+      "verified": "2026-11-29"
     },
     {
       "id": "stack-freshworks-sothebys",
