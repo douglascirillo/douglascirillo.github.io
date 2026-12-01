@@ -1320,8 +1320,8 @@
       <section aria-labelledby="changelog-h">
         <h2 id="changelog-h">What changed, and when?</h2>
         <p>This log is part of the page. Every release that changes how the site works adds its bullet under its day, in the same batch as the change itself. The scope is features, technical changes, and corrections. New writing appears in the Writing section and is not logged here.</p>
-        <details class="acc log-year" open><summary>2026</summary><div class="acc-body">
-        <details class="acc log-month" open><summary>November</summary><div class="acc-body">
+        <details class="acc log-year"><summary>2026</summary><div class="acc-body">
+        <details class="acc log-month"><summary>November</summary><div class="acc-body">
         <details class="acc"><summary>Nov 14, 2026</summary><div class="acc-body"><ul class="log">
           <li><strong>The site launches.</strong> Plain HTML on GitHub Pages: six case studies, four practice pages, a speaking page with the full Synapse transcript. An owned home base that search engines and AI engines can read, instead of renting reach from platforms.</li>
           <li><strong>This colophon.</strong> The build log is part of the product, published from day one.</li>
@@ -1453,11 +1453,16 @@
           <li><strong>Pages that hold still:</strong> A page used to shift a little as it loaded, once when the typefaces arrived and again when the question bar appeared. Each face now has an understudy matched to its measurements standing in until the real one lands, and the headline face loads with the page instead of after it. The bar&rsquo;s space is reserved in the header before the bar mounts, so nothing is pushed down when it does. The largest shift left on any page is a fiftieth of the amount that counts as good.</li>
           <li><strong>Motion, respected everywhere:</strong> The hub cards were the one element still animating for readers whose systems ask for reduced motion; they hold still now, on every page that carries them. The 404 page&rsquo;s opening lines no longer fade in, so their contrast is the same at every moment rather than only once a fade settles.</li>
         </ul></div></details>
-        <details class="acc log-acc-last"><summary>Nov 30, 2026</summary><div class="acc-body"><ul class="log">
+        <details class="acc"><summary>Nov 30, 2026</summary><div class="acc-body"><ul class="log">
           <li><strong>The record, whole on this side too:</strong> Yesterday&rsquo;s retrieval fix added six records to the twin&rsquo;s working registry: the A Place for Mom title and dates, the Builder OS definition, two speaking appearances (Determination and Conductor&rsquo;s Search From Home), the travel-industry overview, and the writing overview. The copy of the record published on this site did not carry them yet. It does now, merged in the site&rsquo;s public form, so the two copies cannot drift apart the next time the record is regenerated.</li>
           <li><strong>A deep link, pointed at the right section:</strong> The Synapse 2019 record&rsquo;s source link carried an anchor from an earlier layout of the speaking page, naming a section that no longer exists. It now points at the Video section, where the talk&rsquo;s listing actually sits, alongside Determination and Conductor.</li>
           <li><strong>The twin learns to talk:</strong> The question bar used to answer only by serving the record&rsquo;s cards word for word. It now composes answers in Douglas&rsquo;s voice from the whole published record and his writing, every sentence checked against the record before it is served; anything that fails the check falls back to the same verbatim cards. The hard lines did not move: what is not published here is not answered, and no figure appears that the record does not carry. The new path cleared the full evaluation battery and a blind read before it was switched on.</li>
           <li><strong>Prose first, and faster:</strong> The generated answer now leads every reply, with the verbatim claims beneath it as the checkable source; a question the generator cannot answer cleanly still opens with a plain statement of what the record covers instead of cards alone. The first launch exposed three failure modes in production within the hour, so the bar rolled back to the previous version while they were fixed, and each fix was gated on the evaluation battery before it went live again. The overview questions also shed a redundant model pass, and the whole path works to a fixed time budget, so a slow model degrades to the record instead of failing.</li>
+        </ul></div></details>
+        </div></details>
+        <details class="acc log-month"><summary>December</summary><div class="acc-body">
+        <details class="acc log-acc-last"><summary>Dec 1, 2026</summary><div class="acc-body"><ul class="log">
+          <li><strong>The log folds itself:</strong> This change log now opens on the current month and the current day only. Every earlier year, month, and day starts collapsed, so the page lands on what changed most recently instead of unrolling the whole history; the rest is one click away, as before.</li>
         </ul></div></details>
         </div></details></div></details>
       </section>
@@ -1483,6 +1488,23 @@
   </footer>
 
 </div>
+<script>
+(function () {
+  var years = document.querySelectorAll('details.log-year');
+  if (!years.length) return;
+  years.forEach(function (y) { y.open = false; });
+  var year = years[years.length - 1];
+  var months = year.querySelectorAll('details.log-month');
+  months.forEach(function (m) { m.open = false; });
+  var month = months[months.length - 1];
+  year.open = true;
+  if (!month) return;
+  month.open = true;
+  var days = month.querySelectorAll('details');
+  days.forEach(function (d) { d.open = false; });
+  if (days.length) days[days.length - 1].open = true;
+})();
+</script>
 <script src="/assets/surface.js?v=20261124-1"></script>
 <script src="/assets/ledger.js?v=20261124-1"></script>
 <script src="/assets/ask.js?v=20261129-1"></script>
