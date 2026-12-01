@@ -1173,8 +1173,8 @@
 
       <section aria-labelledby="ask-h2">
         <h2 id="ask-h2">How does Ask my record work?</h2>
-        <p>Every page on this site has a question box. It answers from one source: a public evidence registry, record.json, that holds every claim on this site as data, word for word, with its source page. The registry is the site, in machine-readable form.</p>
-        <p>A small AI model (Claude Haiku) reads the question and picks which records answer it. A second model then composes the answer in my voice, from the published record and my writing. Every sentence is checked in code against the record before it can serve: each claim has to cite the records it rests on, and no figure may appear in the composed prose that the record does not carry. The figures live on the claims themselves, which serve verbatim as cards beneath the answer, word for word, with their sources linked, so anything the answer says can be checked in the same view. If a draft fails any check, the box opens with a plain statement of what the record covers and serves the same verbatim cards. If no record answers, the box says so and points to the case studies. If a question is out of bounds (my employer beyond my published role, compensation, my family), it gets one fixed refusal, every time. Some exclusions are enforced in code, not just in instructions to the model.</p>
+        <p>Every page on this site has a question box. It answers from two layers. The first is a public evidence registry, record.json, that holds every claim on this site as data, word for word, with its source page. The registry is the site, in machine-readable form, and it is the only layer a figure may come from. The second is a knowledge layer mined from my published writing and my professional archive and promoted into the working set claim by claim, under the same approval discipline as the record itself. Whole categories are held out of it by rule: my current employer beyond my published role, my job search, and anything household or personal.</p>
+        <p>A small AI model (Claude Haiku) reads the question and picks which records and passages answer it. A second model then composes the answer in my voice, from the record and the knowledge layer. Every sentence is checked in code against the material it cites before it can serve, and no figure may appear in the composed prose that the record does not carry. The figures live on the claims themselves, which serve verbatim as cards beneath the answer, word for word, with their sources linked, so anything the answer says can be checked in the same view. If a draft fails any check, the box opens with a plain statement of what the record covers and serves the same verbatim cards. If no record answers, the box says so and points to the case studies. If a question is out of bounds (my employer beyond my published role, compensation, my family), it gets one fixed refusal, every time. Some exclusions are enforced in code, not just in instructions to the model.</p>
         <p>There is one input, docked at the foot of the screen on every page, and it is also the search box (next section). Ask a question and the answer arrives as a turn in the conversation; the page you are on steps back into the conversation&rsquo;s opening turn. The box knows which page you are on. It suggests questions that page can actually answer, prefers that page&rsquo;s records when several could answer, and ends with the next step that fits the page.</p>
         <p>Questions are kept for 90 days so I can read what people actually ask and improve the record. Email addresses and phone numbers are stripped automatically before anything is stored. The question log keeps no visitor identifiers. After 90 days the log deletes itself.</p>
         <p>Cost is capped twice: a monthly ceiling in the code, and a spend limit where the model bill actually lands. There is a kill switch on the site side and on the server side.</p>
@@ -1192,7 +1192,7 @@
 
       <section aria-labelledby="twin-h">
         <h2 id="twin-h">What is the digital twin?</h2>
-        <p>The model that picks records now reads a second document alongside the registry: a private digest of the published work, the essays, the posts, and the case studies, organized by topic and by position. Call it a digital twin. It is not published, and it is not part of the record. It informs which records get picked, how a question is read, and what a composed answer may draw on. It reaches the words a visitor sees only through the record&rsquo;s fence: every composed sentence is checked against the record in code, the claims still serve verbatim from the public registry beneath the answer, and the refusals are unchanged. Knowing and saying stay separate. The twin may know more than the bar may say; the bar may only say what the record holds.</p>
+        <p>The model that picks records now reads a second document alongside the registry: a private digest of the published work, the essays, the posts, and the case studies, organized by topic and by position. Call it a digital twin. It is not published, and it is not part of the record. It informs which records get picked, how a question is read, and what a composed answer may draw on. It reaches the words a visitor sees only through the fence: every composed sentence is checked in code against the material it cites, a figure may appear only where the record itself carries it, the claims still serve verbatim from the public registry beneath the answer, and the refusals are unchanged. Knowing and saying stay separate. The twin may know more than the bar may say; the bar may only say what the record holds.</p>
       </section>
 
       <section aria-labelledby="search-h">
@@ -1264,7 +1264,7 @@
       <section aria-labelledby="arch-h">
         <h2 id="arch-h">How is the site put together?</h2>
         <p>Three layers, one rule: a model can select and arrange. It cannot invent.</p>
-        <svg class="diagram" viewBox="0 0 720 452" role="img" aria-label="Diagram of the site architecture: a visitor uses the composer, which routes keyword searches to an Algolia index built from the published pages and questions to a Lambda function that selects records from the static registry, with DynamoDB for the cost counter and question log, and Amplitude measurement throughout.">
+        <svg class="diagram" viewBox="0 0 720 544" role="img" aria-label="Diagram of the site architecture: a visitor uses the composer, which routes keyword searches to an Algolia index built from the published pages and questions to a Lambda function that answers from the static registry and a knowledge layer mined from the author's writing and archive, with DynamoDB for the cost counter and question log, and Amplitude measurement throughout.">
           <defs>
             <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
               <path d="M0,0 L10,5 L0,10 z" fill="var(--ink)"></path>
@@ -1286,7 +1286,7 @@
           <text class="ds" x="56" y="195">Search and the writing lists</text>
           <rect x="390" y="140" width="290" height="58" rx="8"></rect>
           <text class="dt" x="406" y="163">Ask my record (AWS Lambda)</text>
-          <text class="ds" x="406" y="180">A model selects the records</text>
+          <text class="ds" x="406" y="180">A model selects records and passages</text>
           <text class="ds" x="406" y="195" textLength="268" lengthAdjust="spacingAndGlyphs">Answers composed in my voice; checked in code</text>
           <line x1="185" y1="230" x2="185" y2="200" marker-end="url(#arr)"></line>
           <line x1="535" y1="198" x2="535" y2="230" marker-end="url(#arr)"></line>
@@ -1299,15 +1299,19 @@
           <text class="ds" x="406" y="272">Monthly cost counter</text>
           <text class="ds" x="406" y="287">Question log, kept 90 days, details stripped</text>
           <rect x="215" y="324" width="290" height="58" rx="8"></rect>
-          <text class="dt" x="231" y="347">Amplitude</text>
-          <text class="ds" x="231" y="364">Measurement for the whole site</text>
-          <text class="ds" x="231" y="379">Joined to Algolia under one device ID</text>
-          <rect class="band" x="40" y="404" width="640" height="36" rx="8"></rect>
-          <text class="ds" x="360" y="427" text-anchor="middle">Every change is a git commit, byte-verified on deploy. Each layer has its own kill switch.</text>
+          <text class="dt" x="231" y="347">The knowledge layer</text>
+          <text class="ds" x="231" y="364">From my writing and professional archive</text>
+          <text class="ds" x="231" y="379">Promoted claim by claim, under approval</text>
+          <rect x="215" y="416" width="290" height="58" rx="8"></rect>
+          <text class="dt" x="231" y="439">Amplitude</text>
+          <text class="ds" x="231" y="456">Measurement for the whole site</text>
+          <text class="ds" x="231" y="471">Joined to Algolia under one device ID</text>
+          <rect class="band" x="40" y="496" width="640" height="36" rx="8"></rect>
+          <text class="ds" x="360" y="519" text-anchor="middle">Every change is a git commit, byte-verified on deploy. Each layer has its own kill switch.</text>
         </svg>
         <p>The record layer is static: plain HTML pages and one data file, record.json, holding every approved claim with its source. GitHub Pages serves them.</p>
-        <p>The retrieval layer answers. Keyword searches go to an Algolia index built only from the published pages. Questions go to a small function on AWS: a Claude model picks the records that answer, and a second composes the reply from them in my voice. The claims beneath the answer serve verbatim, and code checks every composed sentence against them before it serves.</p>
-        <p>Nothing is generated ahead of time for a page. The only words a model writes for a visitor are the composed answers inside the question bar, built from the record and checked in code against it before they can serve, and never on a refusal or an unanswered question.</p>
+        <p>The retrieval layer answers. Keyword searches go to an Algolia index built only from the published pages. Questions go to a small function on AWS: a Claude model picks the records and passages that answer, and a second composes the reply from them in my voice. The claims beneath the answer serve verbatim, and code checks every composed sentence against the material it cites before it serves.</p>
+        <p>Nothing is generated ahead of time for a page. The only words a model writes for a visitor are the composed answers inside the question bar, built from the record and the knowledge layer and checked in code against the material they cite before they can serve, and never on a refusal or an unanswered question.</p>
         <p>Measurement runs through Amplitude across the whole site. No names, no emails. Each layer can be switched off on its own; the static record serves either way.</p>
       </section>
 
@@ -1463,6 +1467,9 @@
         <details class="acc log-month"><summary>December</summary><div class="acc-body">
         <details class="acc log-acc-last"><summary>Dec 1, 2026</summary><div class="acc-body"><ul class="log">
           <li><strong>The log folds itself:</strong> This change log now opens on the current month and the current day only. Every earlier year, month, and day starts collapsed, so the page lands on what changed most recently instead of unrolling the whole history; the rest is one click away, as before.</li>
+          <li><strong>Credited where it is written:</strong> The twin&rsquo;s checker now credits a claim&rsquo;s stated scope as well as its text when it verifies an employer name, so an answer about a role no longer fails its check just because the employer sits in the claim&rsquo;s scope line rather than in its sentence. More of those answers now compose in full; the ones that still cannot pass serve the same plain lead-in over the verbatim cards.</li>
+          <li><strong>The refusal, completed:</strong> The question bar&rsquo;s fixed refusal now also covers the job-search family: whether Douglas is looking, open to a new role, interviewing, or planning to leave. Those questions used to fall through to retrieval and draw an unrelated answer; they now get the one fixed refusal, in advance, every time. Questions about what the record says on career topics still answer as before.</li>
+          <li><strong>Two layers, named:</strong> The explanation above now names the twin&rsquo;s second layer plainly: answers compose from the public record and a knowledge layer mined from Douglas&rsquo;s writing and professional archive, promoted claim by claim, with figures still drawn only from the record. The architecture diagram shows the layer too.</li>
         </ul></div></details>
         </div></details></div></details>
       </section>
