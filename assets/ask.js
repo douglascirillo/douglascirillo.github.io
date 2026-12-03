@@ -735,7 +735,7 @@ page: page
 ledgerAskOutcome("none");
 var p2 = document.createElement("p");
 p2.className = "ask-msg";
-p2.textContent = data.text || "";
+p2.textContent = data.text || "The record is not answering right now. The case studies are the fastest way through it.";
 answerBox.appendChild(p2);
 if (data.link) {
 var a2 = document.createElement("a");
