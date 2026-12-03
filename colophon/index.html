@@ -1479,6 +1479,7 @@
         <details class="acc log-acc-last"><summary>Dec 2, 2026</summary><div class="acc-body"><ul class="log">
           <li><strong>Good answers, kept:</strong> A generated answer that passes the checker is now kept for a time and served again, word for word, when the same question is asked again, instead of being composed from scratch. Nothing unproven is kept: refusals, fallbacks, and answers that failed the check are never stored, and any change to the record retires everything kept, since each kept answer is tied to the record exactly as it stood when checked. A repeat question now answers in a fraction of a second, and the monthly tally of model calls counts only the first asking.</li>
           <li><strong>Cold starts, honest failures:</strong> Every ask now leaves a trace: what the record found, what it served, and why. A question the record can define is answered from the record itself, even on a cold start, and the composable stack definition now lives in the record and on the composable practice page in the same words. When an answer cannot be put together, the record says so and shows the claims it found, instead of going quiet the way a cold ask once could.</li>
+          <li><strong>Answers stay in view:</strong> Asking used to hide the suggestion panel the moment a question went in, and the page would shift while the record worked, sometimes stranding the reader at the top when the answer landed. The panel now stays put until the answer arrives, and the answer brings itself into view when it does.</li>
         </ul></div></details>
         </div></details></div></details>
       </section>
@@ -1523,7 +1524,7 @@
 </script>
 <script src="/assets/surface.js?v=20261124-1"></script>
 <script src="/assets/ledger.js?v=20261124-1"></script>
-<script src="/assets/ask.js?v=20261202-1"></script>
+<script src="/assets/ask.js?v=20261202-2"></script>
 <script src="/assets/compose.js?v=20261124-1" defer></script>
 <script src="/assets/experiences.js?v=20261124-1"></script>
 </body>
