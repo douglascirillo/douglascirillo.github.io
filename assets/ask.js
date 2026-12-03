@@ -636,7 +636,6 @@ track("Ask Submitted", {
 page: page,
 via: via
 });
-panel.hidden = true;
 answerBox.hidden = false;
 answerBox.innerHTML = '<p class="ask-msg">Checking the record…</p>';
 fetch(ASK_ENDPOINT, {
@@ -751,8 +750,11 @@ kind: "hub"
 answerBox.appendChild(a2);
 }
 }
+panel.hidden = true;
+try { answerBox.scrollIntoView({ block: "nearest", behavior: "smooth" }); } catch (e) {}
 }).catch(function() {
 answerBox.innerHTML = '<p class="ask-msg">The record is not answering right now. The case studies are the fastest way through it.</p>';
+try { answerBox.scrollIntoView({ block: "nearest", behavior: "smooth" }); } catch (e) {}
 });
 }
 var QWORDS = [ "what", "how", "who", "when", "where", "why", "did", "does", "do", "is", "was", "were", "can", "could", "would", "should", "has", "have" ];
