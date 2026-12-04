@@ -1638,7 +1638,18 @@ return el ? el.offsetTop : null;
 }
 function setStreamOpeningCollapsed(ctx, collapsed, instant) {
 if (!ctx.openingBody || !ctx.openingArticle) return;
-var before = !instant && collapsed ? firstStreamResponseTop(ctx) : null;
+var anchorEl = null;
+var beforeTop = null;
+if (!instant && collapsed && ctx.streamEl) {
+anchorEl = ctx.streamEl.querySelector(".stream-response");
+if (anchorEl) {
+try {
+beforeTop = anchorEl.getBoundingClientRect().top;
+} catch (e) {
+beforeTop = null;
+}
+}
+}
 ctx.openingBody.hidden = collapsed;
 ctx.collapsed = collapsed;
 ctx.openingArticle.classList.toggle("stream-opening-collapsed", collapsed);
@@ -1646,12 +1657,19 @@ var btn = ctx.openingArticle.querySelector(".stream-expand");
 if (btn) {
 btn.setAttribute("aria-expanded", collapsed ? "false" : "true");
 }
-if (before != null) {
-var after = firstStreamResponseTop(ctx);
-if (after != null && after !== before) {
+if (anchorEl && beforeTop !== null) {
+var afterTop = null;
 try {
-window.scrollBy({ top: after - before, left: 0, behavior: "auto" });
+afterTop = anchorEl.getBoundingClientRect().top;
 } catch (e) {}
+if (afterTop !== null && afterTop !== beforeTop) {
+var rootEl = document.documentElement;
+var prevBehavior = rootEl.style.scrollBehavior;
+rootEl.style.scrollBehavior = "auto";
+try {
+window.scrollBy(0, afterTop - beforeTop);
+} catch (e) {}
+rootEl.style.scrollBehavior = prevBehavior;
 }
 }
 }
