@@ -2379,15 +2379,33 @@ lead = capFirst(plan.pointer.covering_name);
 }
 if (lead) streamSF().announce(lead);
 }
+var streamScrollPending = null;
 function streamScrollTurn(el) {
 if (!el) return;
+if (streamScrollPending === el) return;
+streamScrollPending = el;
+var fire = function() {
+if (streamScrollPending === el) streamScrollPending = null;
+var reduced = false;
+try {
+reduced = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+} catch (e) {}
 try {
 if (el.scrollIntoView) {
 el.scrollIntoView({
-block: "nearest"
+block: "nearest",
+behavior: reduced ? "auto" : "smooth"
 });
 }
 } catch (e) {}
+};
+if (typeof requestAnimationFrame === "function") {
+requestAnimationFrame(function() {
+requestAnimationFrame(fire);
+});
+} else {
+fire();
+}
 }
 var REVEAL_MS_PER_WORD = 15;
 var REVEAL_MS_PER_ELEMENT = 150;
