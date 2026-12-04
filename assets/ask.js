@@ -631,6 +631,16 @@ kind: "cta"
 p.appendChild(a);
 return p;
 }
+function scrollAnswerIntoView() {
+var doScroll = function() {
+try { answerBox.scrollIntoView({ block: "nearest", behavior: "smooth" }); } catch (e) {}
+};
+if (window.requestAnimationFrame) {
+window.requestAnimationFrame(function() { window.requestAnimationFrame(doScroll); });
+} else {
+doScroll();
+}
+}
 function ask(q, via) {
 track("Ask Submitted", {
 page: page,
@@ -660,7 +670,17 @@ twin: !!data.gen
 });
 ledgerAskOutcome(data.gen ? "answer_gen" : data.generated ? "answer_prose" : "answer");
 ledgerAskRecords(data.items);
-if (data.gen && data.gen.paragraphs) {
+var skipGen = false;
+if (data.items && data.items.length && data.gen && data.gen.paragraphs) {
+if (data.deterministic) skipGen = true;
+else {
+var normTxt = function(s) { return String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").replace(/\s+/g, " ").trim(); };
+var genJoined = normTxt(data.gen.paragraphs.map(function(p) { return p.text; }).join(" "));
+var itemsJoined = normTxt(data.items.map(function(it) { return it.claim; }).join(" "));
+if (genJoined && genJoined === itemsJoined) skipGen = true;
+}
+}
+if (!skipGen && data.gen && data.gen.paragraphs) {
 data.gen.paragraphs.forEach(function(para) {
 var gp = document.createElement("p");
 gp.className = "ask-prose";
@@ -671,7 +691,7 @@ var gtag = document.createElement("p");
 gtag.className = "ask-gen-tag";
 gtag.textContent = "Answered by Douglas's digital twin. Career facts are cited to the published record; the claims themselves are below, word for word.";
 answerBox.appendChild(gtag);
-} else if (data.generated && data.prose) {
+} else if (!skipGen && data.generated && data.prose) {
 var lead = document.createElement("p");
 lead.className = "ask-prose";
 lead.textContent = data.prose;
@@ -751,10 +771,10 @@ answerBox.appendChild(a2);
 }
 }
 panel.hidden = true;
-try { answerBox.scrollIntoView({ block: "nearest", behavior: "smooth" }); } catch (e) {}
+scrollAnswerIntoView();
 }).catch(function() {
 answerBox.innerHTML = '<p class="ask-msg">The record is not answering right now. The case studies are the fastest way through it.</p>';
-try { answerBox.scrollIntoView({ block: "nearest", behavior: "smooth" }); } catch (e) {}
+scrollAnswerIntoView();
 });
 }
 var QWORDS = [ "what", "how", "who", "when", "where", "why", "did", "does", "do", "is", "was", "were", "can", "could", "would", "should", "has", "have" ];
