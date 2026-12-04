@@ -1650,7 +1650,7 @@ if (before != null) {
 var after = firstStreamResponseTop(ctx);
 if (after != null && after !== before) {
 try {
-window.scrollBy(0, after - before);
+window.scrollBy({ top: after - before, left: 0, behavior: "auto" });
 } catch (e) {}
 }
 }
@@ -2836,14 +2836,17 @@ if (R.prep.receipt) R.el.appendChild(R.prep.receipt);
 R.el.classList.remove("stream-revealing");
 revealTeardown(R);
 if (R.ctx.reveal === R) R.ctx.reveal = null;
+var openingWasCollapsed = !!R.ctx.collapsed;
 R.completion(R.finishReason || "complete");
+if (!openingWasCollapsed && R.ctx.collapsed && R.follow && R.el.isConnected) streamScrollTurn(R.el);
 }
 function revealFollow(R) {
 if (!R.follow) return;
 try {
 if (R.el.scrollIntoView) {
 R.el.scrollIntoView({
-block: "nearest"
+block: "nearest",
+behavior: "auto"
 });
 }
 } catch (e) {}
