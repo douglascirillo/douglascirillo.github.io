@@ -500,6 +500,79 @@
       try { window.DCInternal = flagged; } catch (e) {}
       return flagged;
     })();
+    /* Verification-traffic tag (verification-tagging build, Dec 7,
+       2026): deploy-day verification traffic — the owner's checks
+       in an unflagged browser, Muse's live probes, launch
+       testing — is audience-shaped but is not audience, and it
+       inflated the counts the weekly recap reads (week 4's page
+       views had to be bracketed by hand: 123 gross against 81
+       excluding launch day). Unlike the internal flag above,
+       which excludes the owner's own browser outright, this tag
+       keeps the traffic measurable and marks it instead:
+       visiting any page with ?verify=1 stores the marker
+       (localStorage dc_verify_v1); ?verify=0 clears it. While
+       the marker is set, every event carries the property
+       traffic_type = "verification" (stamped by the traffic-type
+       enrichment plugin in start(), beside bot-classification),
+       and the same value is set as a user property; unmarked
+       browsers stamp traffic_type = "audience". The parameter
+       is removed from the address bar once read, so a copied or
+       shared link cannot tag its recipient. The tag never
+       changes the consent gate or the internal flag: a browser
+       carrying both markers sends nothing, because the internal
+       flag still keeps the SDK from loading at all. The tagged
+       state is observable on the page: data-verify="true" on
+       <html>, window.DCVerify, and DCAmplitude.isVerify(); a
+       set or clear that did not stick stamps
+       data-verify="set-failed" instead, and a failed set
+       still tags the load that carried the parameter, from
+       memory, so a probe browser with storage blocked is
+       tagged on every URL it visits with the parameter. */
+    var DC_VERIFY = (function () {
+      var flagged = false;
+      var want = null;
+      try {
+        var params = new URLSearchParams(window.location.search);
+        want = params.get("verify");
+        if (want === "1") {
+          window.localStorage.setItem("dc_verify_v1", "1");
+        } else if (want === "0") {
+          window.localStorage.removeItem("dc_verify_v1");
+        }
+        flagged = window.localStorage.getItem("dc_verify_v1") === "1";
+      } catch (e) { flagged = false; }
+      if (want !== null) {
+        /* The parameter has done its work; take it out of the
+           address bar. Only the verify pair is removed, by
+           splitting and rejoining on "&" without decoding, so
+           every other parameter and the hash survive
+           byte-identical. */
+        try {
+          var pairs = window.location.search.replace(/^\?/, "").split("&")
+            .filter(function (p) { return p && p.split("=")[0] !== "verify"; });
+          var cleaned = window.location.pathname +
+            (pairs.length ? "?" + pairs.join("&") : "") +
+            window.location.hash;
+          window.history.replaceState(null, "", cleaned);
+        } catch (e) {}
+      }
+      var persistFailed = (want === "1" && !flagged) ||
+                          (want === "0" && flagged);
+      if (want === "1" && !flagged) {
+        /* The set did not stick (storage unavailable): tag this
+           load from memory, so a probe that carries the
+           parameter on every URL is still tagged; the
+           set-failed stamp keeps the failure visible. */
+        flagged = true;
+      }
+      if (persistFailed) {
+        try { document.documentElement.setAttribute("data-verify", "set-failed"); } catch (e) {}
+      } else if (flagged) {
+        try { document.documentElement.setAttribute("data-verify", "true"); } catch (e) {}
+      }
+      try { window.DCVerify = flagged; } catch (e) {}
+      return flagged;
+    })();
     /* Consent gate for measurement (amplitude-consent-gate build
        sheet): one detection, one choice. The stored choice under
        dc_ledger_consent_v1 governs both the on-device ledger
@@ -845,6 +918,7 @@
                 var botId = new window.amplitude.Identify();
                 botId.set('is_bot', BOT_CLS.is_bot);
                 botId.set('user_agent_type', BOT_CLS.user_agent_type);
+                botId.set('traffic_type', DC_VERIFY ? 'verification' : 'audience');
                 window.amplitude.identify(botId);
               }
               if (typeof window.amplitude.add === 'function') {
@@ -862,6 +936,31 @@
                 });
               }
             } catch (e) { /* Classification must never break analytics. */ }
+            /* Verification-traffic tag (Dec 7, 2026): the user
+               property rides the bot classification's Identify
+               above (one $identify per load, not two); this
+               enrichment plugin stamps traffic_type on every
+               event. Enrichment runs for every event the SDK
+               sends, autocapture included, so [Amplitude] Page
+               Viewed carries the tag too. The event property is
+               the per-event truth; the user property is
+               last-write-wins per device. */
+            try {
+              var trafficType = DC_VERIFY ? 'verification' : 'audience';
+              if (typeof window.amplitude.add === 'function') {
+                window.amplitude.add({
+                  name: 'traffic-type',
+                  type: 'enrichment',
+                  execute: function (event) {
+                    var props = {};
+                    for (var k in event.event_properties) { props[k] = event.event_properties[k]; }
+                    props.traffic_type = trafficType;
+                    event.event_properties = props;
+                    return Promise.resolve(event);
+                  }
+                });
+              }
+            } catch (e) { /* Tagging must never break analytics. */ }
             while (pending.length) {
               var queued = pending.shift();
               try { window.amplitude.track('Link Clicked', queued); } catch (e) {}
@@ -1023,6 +1122,7 @@
     window.DCAmplitude = {
       gate: function () { return AMP_GATE; },
       isInternal: function () { return DC_INTERNAL; },
+      isVerify: function () { return DC_VERIFY; },
       isReady: function () { return ready; },
       whenReady: onAmpReady,
       /* Deferred Link Clicked (link-clicked delivery fix,
