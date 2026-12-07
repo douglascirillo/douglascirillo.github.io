@@ -501,6 +501,79 @@
       try { window.DCInternal = flagged; } catch (e) {}
       return flagged;
     })();
+    /* Verification-traffic tag (verification-tagging build, Dec 7,
+       2026): deploy-day verification traffic — the owner's checks
+       in an unflagged browser, Muse's live probes, launch
+       testing — is audience-shaped but is not audience, and it
+       inflated the counts the weekly recap reads (week 4's page
+       views had to be bracketed by hand: 123 gross against 81
+       excluding launch day). Unlike the internal flag above,
+       which excludes the owner's own browser outright, this tag
+       keeps the traffic measurable and marks it instead:
+       visiting any page with ?verify=1 stores the marker
+       (localStorage dc_verify_v1); ?verify=0 clears it. While
+       the marker is set, every event carries the property
+       traffic_type = "verification" (stamped by the traffic-type
+       enrichment plugin in start(), beside bot-classification),
+       and the same value is set as a user property; unmarked
+       browsers stamp traffic_type = "audience". The parameter
+       is removed from the address bar once read, so a copied or
+       shared link cannot tag its recipient. The tag never
+       changes the consent gate or the internal flag: a browser
+       carrying both markers sends nothing, because the internal
+       flag still keeps the SDK from loading at all. The tagged
+       state is observable on the page: data-verify="true" on
+       <html>, window.DCVerify, and DCAmplitude.isVerify(); a
+       set or clear that did not stick stamps
+       data-verify="set-failed" instead, and a failed set
+       still tags the load that carried the parameter, from
+       memory, so a probe browser with storage blocked is
+       tagged on every URL it visits with the parameter. */
+    var DC_VERIFY = (function () {
+      var flagged = false;
+      var want = null;
+      try {
+        var params = new URLSearchParams(window.location.search);
+        want = params.get("verify");
+        if (want === "1") {
+          window.localStorage.setItem("dc_verify_v1", "1");
+        } else if (want === "0") {
+          window.localStorage.removeItem("dc_verify_v1");
+        }
+        flagged = window.localStorage.getItem("dc_verify_v1") === "1";
+      } catch (e) { flagged = false; }
+      if (want !== null) {
+        /* The parameter has done its work; take it out of the
+           address bar. Only the verify pair is removed, by
+           splitting and rejoining on "&" without decoding, so
+           every other parameter and the hash survive
+           byte-identical. */
+        try {
+          var pairs = window.location.search.replace(/^\?/, "").split("&")
+            .filter(function (p) { return p && p.split("=")[0] !== "verify"; });
+          var cleaned = window.location.pathname +
+            (pairs.length ? "?" + pairs.join("&") : "") +
+            window.location.hash;
+          window.history.replaceState(null, "", cleaned);
+        } catch (e) {}
+      }
+      var persistFailed = (want === "1" && !flagged) ||
+                          (want === "0" && flagged);
+      if (want === "1" && !flagged) {
+        /* The set did not stick (storage unavailable): tag this
+           load from memory, so a probe that carries the
+           parameter on every URL is still tagged; the
+           set-failed stamp keeps the failure visible. */
+        flagged = true;
+      }
+      if (persistFailed) {
+        try { document.documentElement.setAttribute("data-verify", "set-failed"); } catch (e) {}
+      } else if (flagged) {
+        try { document.documentElement.setAttribute("data-verify", "true"); } catch (e) {}
+      }
+      try { window.DCVerify = flagged; } catch (e) {}
+      return flagged;
+    })();
     /* Consent gate for measurement (amplitude-consent-gate build
        sheet): one detection, one choice. The stored choice under
        dc_ledger_consent_v1 governs both the on-device ledger
@@ -846,6 +919,7 @@
                 var botId = new window.amplitude.Identify();
                 botId.set('is_bot', BOT_CLS.is_bot);
                 botId.set('user_agent_type', BOT_CLS.user_agent_type);
+                botId.set('traffic_type', DC_VERIFY ? 'verification' : 'audience');
                 window.amplitude.identify(botId);
               }
               if (typeof window.amplitude.add === 'function') {
@@ -863,6 +937,31 @@
                 });
               }
             } catch (e) { /* Classification must never break analytics. */ }
+            /* Verification-traffic tag (Dec 7, 2026): the user
+               property rides the bot classification's Identify
+               above (one $identify per load, not two); this
+               enrichment plugin stamps traffic_type on every
+               event. Enrichment runs for every event the SDK
+               sends, autocapture included, so [Amplitude] Page
+               Viewed carries the tag too. The event property is
+               the per-event truth; the user property is
+               last-write-wins per device. */
+            try {
+              var trafficType = DC_VERIFY ? 'verification' : 'audience';
+              if (typeof window.amplitude.add === 'function') {
+                window.amplitude.add({
+                  name: 'traffic-type',
+                  type: 'enrichment',
+                  execute: function (event) {
+                    var props = {};
+                    for (var k in event.event_properties) { props[k] = event.event_properties[k]; }
+                    props.traffic_type = trafficType;
+                    event.event_properties = props;
+                    return Promise.resolve(event);
+                  }
+                });
+              }
+            } catch (e) { /* Tagging must never break analytics. */ }
             while (pending.length) {
               var queued = pending.shift();
               try { window.amplitude.track('Link Clicked', queued); } catch (e) {}
@@ -1024,6 +1123,7 @@
     window.DCAmplitude = {
       gate: function () { return AMP_GATE; },
       isInternal: function () { return DC_INTERNAL; },
+      isVerify: function () { return DC_VERIFY; },
       isReady: function () { return ready; },
       whenReady: onAmpReady,
       /* Deferred Link Clicked (link-clicked delivery fix,
@@ -1485,12 +1585,15 @@
         <details class="acc"><summary>Dec 3, 2026</summary><div class="acc-body"><ul class="log">
           <li><strong>The right talk, named:</strong> The breadcrumbs on the Conductor and Synapse talk pages both named a different talk, Determination. Each now names the talk its page carries. The structured data had it right throughout; the visible trail did not, and an AI visibility page analysis caught the first mismatch.</li>
         </ul></div></details>
-        <details class="acc log-acc-last"><summary>Dec 4, 2026</summary><div class="acc-body"><ul class="log">
+        <details class="acc"><summary>Dec 4, 2026</summary><div class="acc-body"><ul class="log">
           <li><strong>Said once:</strong> A definition the record serves word for word was arriving twice, the same text set as prose above the very claim card that carries it. Those serves now show the claim once. The answer also waits for the page to settle before it scrolls into view, so it no longer shifts on its way there.</li>
           <li><strong>Settled on the composed pages:</strong> Asking from a composed page could leave the reader back at the top of the page, the answer itself below the fold, because the scroll fired while the page was still rearranging itself around the answer. The scroll there now waits for the page to settle before it moves, and one turn's scroll lands once, however many times it is called.</li>
           <li><strong>On the answer, not the top:</strong> The settle above did not cure the jump, and a live check after it shipped still landed at the top of the page. The fold of the opening above the first answer was adjusting the scroll as an animation, against the answer's own scroll. That adjustment and the follow scrolls during an answer's reveal are instant now, and the last step of the first turn sets the reader on the answer itself.</li>
           <li><strong>Said once, completed:</strong> The duplicate fix had a server half, deployed today. A definition question on the composed surface now returns its claims a single time, education questions answer from the same record, and a question about pay gets a plain deflection.</li>
           <li><strong>Landed on the answer:</strong> The jump survived the settle above because of a second cause. When the opening folds away, the browser pulls the scroll back on its own, and the fold's own adjustment then subtracted the opening's full height a second time, which carried the reader to the top. The adjustment now measures how far the answer actually moved on screen and corrects only that difference. The first answer stays in view.</li>
+        </ul></div></details>
+        <details class="acc log-acc-last"><summary>Dec 7, 2026</summary><div class="acc-body"><ul class="log">
+          <li><strong>Verification traffic, tagged at the source:</strong> Deploy-day checking, live probes, and launch testing now carry a traffic_type marker in the measurement, stamped on every event from a browser that has visited any page with ?verify=1, so verification visits can be separated from audience visits instead of bracketed by hand after the fact. The owner&rsquo;s own browser stays excluded outright, as before; this tag covers every other checking browser.</li>
         </ul></div></details>
         </div></details></div></details>
       </section>
