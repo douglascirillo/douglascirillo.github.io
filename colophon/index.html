@@ -1364,7 +1364,7 @@
       <section aria-labelledby="arch-h">
         <h2 id="arch-h">How is the site put together?</h2>
         <p>Three layers, one rule: a model can select and arrange. It cannot invent.</p>
-        <svg class="diagram" viewBox="0 0 720 544" role="img" aria-label="Diagram of the site architecture: a visitor uses the composer, which routes keyword searches to an Algolia index built from the published pages and questions to a Lambda function that answers from the static registry and a knowledge layer mined from the author's writing and archive, with DynamoDB for the cost counter and question log, and Amplitude measurement throughout.">
+        <svg class="diagram" viewBox="0 0 720 692" role="img" aria-label="Diagram of the site architecture: a visitor uses the composer, which gives one response in the conversation, drawing on an Algolia index built from the published pages and on Ask my record, a Lambda function that answers from the static record, a knowledge layer mined from the author's writing and archive, and a private digest of the published work, with DynamoDB for the cost counter, the question log, and a cache of checked answers, and Amplitude measurement throughout, with verification traffic tagged and bots classified.">
           <defs>
             <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
               <path d="M0,0 L10,5 L0,10 z" fill="var(--ink)"></path>
@@ -1376,38 +1376,52 @@
           <rect x="210" y="64" width="300" height="44" rx="8"></rect>
           <text class="dt" x="360" y="84" text-anchor="middle">The composer</text>
           <text class="ds" x="360" y="100" text-anchor="middle">One input on every page</text>
-          <line x1="300" y1="108" x2="190" y2="138" marker-end="url(#arr)"></line>
-          <text class="dl" x="212" y="118">keywords</text>
-          <line x1="420" y1="108" x2="530" y2="138" marker-end="url(#arr)"></line>
-          <text class="dl" x="462" y="118">questions</text>
-          <rect x="40" y="140" width="290" height="58" rx="8"></rect>
-          <text class="dt" x="56" y="163">Algolia index</text>
-          <text class="ds" x="56" y="180">Built only from published pages</text>
-          <text class="ds" x="56" y="195">Search and the writing lists</text>
-          <rect x="390" y="140" width="290" height="58" rx="8"></rect>
-          <text class="dt" x="406" y="163">Ask my record (AWS Lambda)</text>
-          <text class="ds" x="406" y="180">A model selects records and passages</text>
-          <text class="ds" x="406" y="195" textLength="268" lengthAdjust="spacingAndGlyphs">Answers composed in my voice; checked in code</text>
-          <line x1="185" y1="230" x2="185" y2="200" marker-end="url(#arr)"></line>
-          <line x1="535" y1="198" x2="535" y2="230" marker-end="url(#arr)"></line>
-          <rect x="40" y="232" width="290" height="58" rx="8"></rect>
-          <text class="dt" x="56" y="255">The static record (GitHub Pages)</text>
-          <text class="ds" x="56" y="272">Plain HTML pages + record.json</text>
-          <text class="ds" x="56" y="287">Every approved claim, with its source</text>
-          <rect x="390" y="232" width="290" height="58" rx="8"></rect>
-          <text class="dt" x="406" y="255">DynamoDB</text>
-          <text class="ds" x="406" y="272">Monthly cost counter</text>
-          <text class="ds" x="406" y="287">Question log, kept 90 days, details stripped</text>
-          <rect x="215" y="324" width="290" height="58" rx="8"></rect>
-          <text class="dt" x="231" y="347">The knowledge layer</text>
-          <text class="ds" x="231" y="364">From my writing and professional archive</text>
-          <text class="ds" x="231" y="379">Promoted claim by claim, under approval</text>
-          <rect x="215" y="416" width="290" height="58" rx="8"></rect>
-          <text class="dt" x="231" y="439">Amplitude</text>
-          <text class="ds" x="231" y="456">Measurement for the whole site</text>
-          <text class="ds" x="231" y="471">Joined to Algolia under one device ID</text>
-          <rect class="band" x="40" y="496" width="640" height="36" rx="8"></rect>
-          <text class="ds" x="360" y="519" text-anchor="middle">Every site change is a git commit, byte-verified on deploy; the twin ships as a hash-verified package.</text>
+          <line x1="360" y1="108" x2="360" y2="124"></line>
+          <line x1="185" y1="124" x2="535" y2="124"></line>
+          <line x1="185" y1="124" x2="185" y2="146" marker-end="url(#arr)"></line>
+          <line x1="535" y1="124" x2="535" y2="146" marker-end="url(#arr)"></line>
+          <text class="dl" x="370" y="120">one response</text>
+          <rect x="40" y="148" width="290" height="74" rx="8"></rect>
+          <text class="dt" x="56" y="171">Algolia index</text>
+          <text class="ds" x="56" y="188">Built only from published pages</text>
+          <text class="ds" x="56" y="203">Search and the writing lists</text>
+          <text class="ds" x="56" y="218">Rebuilt on every publish</text>
+          <rect x="390" y="148" width="290" height="74" rx="8"></rect>
+          <text class="dt" x="406" y="171">Ask my record (AWS Lambda)</text>
+          <text class="ds" x="406" y="188">A model selects records and passages</text>
+          <text class="ds" x="406" y="203" textLength="268" lengthAdjust="spacingAndGlyphs">Answers composed in my voice; checked in code</text>
+          <text class="ds" x="406" y="218">Sorted into lanes first; a refusal holds</text>
+          <line x1="185" y1="252" x2="185" y2="224" marker-end="url(#arr)"></line>
+          <line x1="535" y1="222" x2="535" y2="252" marker-end="url(#arr)"></line>
+          <rect x="40" y="254" width="290" height="74" rx="8"></rect>
+          <text class="dt" x="56" y="277">The static record (GitHub Pages)</text>
+          <text class="ds" x="56" y="294">Plain HTML pages + record.json</text>
+          <text class="ds" x="56" y="309">Every approved claim, with its source</text>
+          <text class="ds" x="56" y="324">Every figure comes from these claims alone</text>
+          <rect x="390" y="254" width="290" height="74" rx="8"></rect>
+          <text class="dt" x="406" y="277">DynamoDB</text>
+          <text class="ds" x="406" y="294">Monthly cost counter</text>
+          <text class="ds" x="406" y="309">Question log, kept 90 days, details stripped</text>
+          <text class="ds" x="406" y="324" textLength="268" lengthAdjust="spacingAndGlyphs">Answer cache, cleared when the record changes</text>
+          <rect x="40" y="362" width="290" height="58" rx="8"></rect>
+          <text class="dt" x="56" y="385">The knowledge layer</text>
+          <text class="ds" x="56" y="402">From my writing and professional archive</text>
+          <text class="ds" x="56" y="417">Promoted claim by claim, under approval</text>
+          <rect x="390" y="362" width="290" height="58" rx="8"></rect>
+          <text class="dt" x="406" y="385">The twin digest</text>
+          <text class="ds" x="406" y="402">A private digest of the published work</text>
+          <text class="ds" x="406" y="417">Read by the selecting model; never published</text>
+          <rect x="215" y="454" width="290" height="58" rx="8"></rect>
+          <text class="dt" x="231" y="477">Compositions</text>
+          <text class="ds" x="231" y="494">Seven intents, one block library</text>
+          <text class="ds" x="231" y="509" textLength="268" lengthAdjust="spacingAndGlyphs">Assembled in the conversation; gated in code</text>
+          <rect x="215" y="546" width="290" height="74" rx="8"></rect>
+          <text class="dt" x="231" y="569">Amplitude</text>
+          <text class="ds" x="231" y="586">Measurement for the whole site</text>
+          <text class="ds" x="231" y="601">Joined to Algolia under one device ID</text>
+          <text class="ds" x="231" y="616" textLength="268" lengthAdjust="spacingAndGlyphs">Verification traffic tagged; bots classified</text>
+          <rect class="band" x="40" y="644" width="640" height="36" rx="8"></rect>
+          <text class="ds" x="360" y="667" text-anchor="middle">Every site change is a git commit, byte-verified on deploy; the twin ships as a hash-verified package.</text>
         </svg>
         <p>The record layer is static: plain HTML pages and one data file, record.json, holding every approved claim with its source. GitHub Pages serves them.</p>
         <p>The retrieval layer answers. Keyword searches go to an Algolia index built only from the published pages. Questions go to a small function on AWS: a Claude model picks the records and passages that answer, and a second composes the reply from them in my voice. The claims beneath the answer serve verbatim, and code checks every composed sentence against the material it cites before it serves.</p>
@@ -1597,9 +1611,12 @@
           <li><strong>Said once, completed:</strong> The duplicate fix had a server half, deployed today. A definition question on the composed surface now returns its claims a single time, education questions answer from the same record, and a question about pay gets a plain deflection.</li>
           <li><strong>Landed on the answer:</strong> The jump survived the settle above because of a second cause. When the opening folds away, the browser pulls the scroll back on its own, and the fold's own adjustment then subtracted the opening's full height a second time, which carried the reader to the top. The adjustment now measures how far the answer actually moved on screen and corrects only that difference. The first answer stays in view.</li>
         </ul></div></details>
-        <details class="acc log-acc-last"><summary>Dec 7, 2026</summary><div class="acc-body"><ul class="log">
+        <details class="acc"><summary>Dec 7, 2026</summary><div class="acc-body"><ul class="log">
           <li><strong>Verification traffic, tagged at the source:</strong> Deploy-day checking, live probes, and launch testing now carry a traffic_type marker in the measurement, stamped on every event from a browser that has visited any page with ?verify=1, so verification visits can be separated from audience visits instead of bracketed by hand after the fact. The owner&rsquo;s own browser stays excluded outright, as before; this tag covers every other checking browser.</li>
           <li><strong>Answer lanes.</strong> The bar now sorts a question into a lane before it answers. A question about a platform or an idea serves the published primer for it word for word, with only the record claims that name it beneath, so a question about Twilio Segment can no longer stack cards about everything else. A question naming Adobe serves a neutral split, a line each for its analytics and its experience tools, and no verdict. A follow-up that presses after a refusal gets the same fixed refusal again, and one that changes the subject without naming it gets a one-line clarifier instead of a guess. On the generated path, a gate keeps the claims to the thing actually asked about.</li>
+        </ul></div></details>
+        <details class="acc log-acc-last"><summary>Dec 9, 2026</summary><div class="acc-body"><ul class="log">
+          <li><strong>The architecture, redrawn:</strong> The diagram above had fallen behind the site it describes, and it now matches it. The composer no longer sorts each line toward search or the record; it gives one response. The lanes a question is sorted into are named inside the ask path, the twin&rsquo;s private digest is drawn in beside the knowledge layer, and the conversation&rsquo;s compositions have a box of their own, built from the seven intents and the block library and gated before they serve. Checked answers are shown as kept in the store and re-served until the record changes, and the measurement box now names the verification tag and the bot classification. The layers did not change; the picture caught up with them.</li>
         </ul></div></details>
         </div></details></div></details>
       </section>
