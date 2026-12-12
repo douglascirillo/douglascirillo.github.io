@@ -1370,7 +1370,7 @@
       <section aria-labelledby="arch-h">
         <h2 id="arch-h">How is the site put together?</h2>
         <p>Three layers, one rule: a model can select and arrange. It cannot invent.</p>
-        <svg class="diagram" viewBox="0 0 720 692" role="img" aria-label="Diagram of the site architecture: a visitor uses the composer, which gives one response in the conversation, drawing on an Algolia index built from the published pages and on Ask my record, a Lambda function that answers from the static record, a knowledge layer mined from the author's writing and archive, and a private digest of the published work, with DynamoDB for the cost counter, the question log, and a cache of checked answers, and Amplitude measurement throughout, with verification traffic tagged and bots classified.">
+        <svg class="diagram" viewBox="0 0 720 784" role="img" aria-label="Diagram of the site architecture: a visitor uses the composer, which gives one response in the conversation, drawing on an Algolia index built from the published pages and on Ask my record, a Lambda function that answers from the static record, a knowledge layer mined from the author's writing and archive, and a private digest of the published work, with DynamoDB for the cost counter, the question log, and a cache of checked answers, an MCP record server that answers agents with read-only tools drawn from a narrower set of the same record, and Amplitude measurement throughout, with verification traffic tagged and bots classified.">
           <defs>
             <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
               <path d="M0,0 L10,5 L0,10 z" fill="var(--ink)"></path>
@@ -1397,37 +1397,43 @@
           <text class="ds" x="406" y="188">A model selects records and passages</text>
           <text class="ds" x="406" y="203" textLength="268" lengthAdjust="spacingAndGlyphs">Answers composed in my voice; checked in code</text>
           <text class="ds" x="406" y="218">Sorted into lanes first; a refusal holds</text>
-          <line x1="185" y1="252" x2="185" y2="224" marker-end="url(#arr)"></line>
-          <line x1="535" y1="222" x2="535" y2="252" marker-end="url(#arr)"></line>
-          <rect x="40" y="254" width="290" height="74" rx="8"></rect>
-          <text class="dt" x="56" y="277">The static record (GitHub Pages)</text>
-          <text class="ds" x="56" y="294">Plain HTML pages + record.json</text>
-          <text class="ds" x="56" y="309">Every approved claim, with its source</text>
-          <text class="ds" x="56" y="324">Every figure comes from these claims alone</text>
-          <rect x="390" y="254" width="290" height="74" rx="8"></rect>
-          <text class="dt" x="406" y="277">DynamoDB</text>
-          <text class="ds" x="406" y="294">Monthly cost counter</text>
-          <text class="ds" x="406" y="309">Question log, kept 90 days, details stripped</text>
-          <text class="ds" x="406" y="324" textLength="268" lengthAdjust="spacingAndGlyphs">Answer cache, cleared when the record changes</text>
-          <rect x="40" y="362" width="290" height="58" rx="8"></rect>
-          <text class="dt" x="56" y="385">The knowledge layer</text>
-          <text class="ds" x="56" y="402">From my writing and professional archive</text>
-          <text class="ds" x="56" y="417">Promoted claim by claim, under approval</text>
-          <rect x="390" y="362" width="290" height="58" rx="8"></rect>
-          <text class="dt" x="406" y="385">The twin digest</text>
-          <text class="ds" x="406" y="402">A private digest of the published work</text>
-          <text class="ds" x="406" y="417">Read by the selecting model; never published</text>
-          <rect x="215" y="454" width="290" height="58" rx="8"></rect>
-          <text class="dt" x="231" y="477">Compositions</text>
-          <text class="ds" x="231" y="494">Seven intents, one block library</text>
-          <text class="ds" x="231" y="509" textLength="268" lengthAdjust="spacingAndGlyphs">Assembled in the conversation; gated in code</text>
-          <rect x="215" y="546" width="290" height="74" rx="8"></rect>
-          <text class="dt" x="231" y="569">Amplitude</text>
-          <text class="ds" x="231" y="586">Measurement for the whole site</text>
-          <text class="ds" x="231" y="601">Joined to Algolia under one device ID</text>
-          <text class="ds" x="231" y="616" textLength="268" lengthAdjust="spacingAndGlyphs">Verification traffic tagged; bots classified</text>
-          <rect class="band" x="40" y="644" width="640" height="36" rx="8"></rect>
-          <text class="ds" x="360" y="667" text-anchor="middle">Every site change is a git commit, byte-verified on deploy; the twin ships as a hash-verified package.</text>
+          <line x1="185" y1="300" x2="213" y2="300" marker-end="url(#arr)"></line>
+          <rect x="215" y="240" width="290" height="74" rx="8"></rect>
+          <text class="dt" x="231" y="263">MCP record server (AWS Lambda)</text>
+          <text class="ds" x="231" y="280">Read-only tools for agents</text>
+          <text class="ds" x="231" y="295" textLength="268" lengthAdjust="spacingAndGlyphs">get_proof, get_stack, get_position, list_essays</text>
+          <text class="ds" x="231" y="310" textLength="268" lengthAdjust="spacingAndGlyphs">A narrower set of the record; nothing generated</text>
+          <line x1="185" y1="344" x2="185" y2="224" marker-end="url(#arr)"></line>
+          <line x1="535" y1="222" x2="535" y2="344" marker-end="url(#arr)"></line>
+          <rect x="40" y="346" width="290" height="74" rx="8"></rect>
+          <text class="dt" x="56" y="369">The static record (GitHub Pages)</text>
+          <text class="ds" x="56" y="386">Plain HTML pages + record.json</text>
+          <text class="ds" x="56" y="401">Every approved claim, with its source</text>
+          <text class="ds" x="56" y="416">Every figure comes from these claims alone</text>
+          <rect x="390" y="346" width="290" height="74" rx="8"></rect>
+          <text class="dt" x="406" y="369">DynamoDB</text>
+          <text class="ds" x="406" y="386">Monthly cost counter</text>
+          <text class="ds" x="406" y="401">Question log, kept 90 days, details stripped</text>
+          <text class="ds" x="406" y="416" textLength="268" lengthAdjust="spacingAndGlyphs">Answer cache, cleared when the record changes</text>
+          <rect x="40" y="454" width="290" height="58" rx="8"></rect>
+          <text class="dt" x="56" y="477">The knowledge layer</text>
+          <text class="ds" x="56" y="494">From my writing and professional archive</text>
+          <text class="ds" x="56" y="509">Promoted claim by claim, under approval</text>
+          <rect x="390" y="454" width="290" height="58" rx="8"></rect>
+          <text class="dt" x="406" y="477">The twin digest</text>
+          <text class="ds" x="406" y="494">A private digest of the published work</text>
+          <text class="ds" x="406" y="509">Read by the selecting model; never published</text>
+          <rect x="215" y="546" width="290" height="58" rx="8"></rect>
+          <text class="dt" x="231" y="569">Compositions</text>
+          <text class="ds" x="231" y="586">Seven intents, one block library</text>
+          <text class="ds" x="231" y="601" textLength="268" lengthAdjust="spacingAndGlyphs">Assembled in the conversation; gated in code</text>
+          <rect x="215" y="638" width="290" height="74" rx="8"></rect>
+          <text class="dt" x="231" y="661">Amplitude</text>
+          <text class="ds" x="231" y="678">Measurement for the whole site</text>
+          <text class="ds" x="231" y="693">Joined to Algolia under one device ID</text>
+          <text class="ds" x="231" y="708" textLength="268" lengthAdjust="spacingAndGlyphs">Verification traffic tagged; bots classified</text>
+          <rect class="band" x="40" y="736" width="640" height="36" rx="8"></rect>
+          <text class="ds" x="360" y="759" text-anchor="middle">Every site change is a git commit, byte-verified on deploy; the twin ships as a hash-verified package.</text>
         </svg>
         <p>The record layer is static: plain HTML pages and one data file, record.json, holding every approved claim with its source. GitHub Pages serves them.</p>
         <p>The retrieval layer answers. Keyword searches go to an Algolia index built only from the published pages. Questions go to a small function on AWS: a Claude model picks the records and passages that answer, and a second composes the reply from them in my voice. The claims beneath the answer serve verbatim, and code checks every composed sentence against the material it cites before it serves.</p>
@@ -1644,6 +1650,7 @@
           <li>The Lab got a shipping ritual. New Lab pieces ship on Saturdays, when they ship, under the name the Saturday Shipshow, badge and all. A Saturday with nothing verified stays dark: no ship, no name, no post. The Lab page carries the badge and the house rule.</li>
           <li><strong>Settled figures, enforced.</strong> A correction pass over the machine-readable surfaces. The llms index and the generated full-text file were aligned to the settled-figures standard, and two records were retired from the registry. The generator now strips anything that has not been settled before the file publishes, so a regeneration cannot bring it back.</li>
           <li><strong>Settled figures, enforced in the blocks.</strong> The correction reached the composition library the Ask bar assembles its answers from. One proof block carried figures that were never settled; the block now stands on its settled remainder, and the same correction was applied to every copy of the library, including the copy the bar's server will carry next.</li>
+          <li><strong>Wording, corrected to the record.</strong> The Sotheby&rsquo;s page description was replaced, so that summary carries only settled wording. Two figure wordings were corrected across the site: the Sotheby&rsquo;s click-through figure is now qualified as on-site search, and the A Place for Mom figure is now stated as organic share. The architecture diagram above now includes the MCP record server, fed by the same static record.</li>
         </ul></div></details>
         </div></details></div></details>
       </section>
