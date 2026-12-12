@@ -45,6 +45,7 @@
 - [The Fence](https://douglascirillo.com/fence/): every settled figure on the site with its only allowed wording, its scope, the pages allowed to cite it, and the versions it refuses. The page builds from a public registry file; a settled figure with no fence does not render.
 - [The Taxonomy Clinic](https://douglascirillo.com/taxonomy-clinic/): a fictional home goods catalog of 169 invented records. The visitor rebuilds its departments and filters, then thirteen simulated shoppers grade the structure on findability alone. One record is unfiled by design and cannot be found under any structure.
 - [The Handoff](https://douglascirillo.com/the-handoff/): a fictional ferry booking site whose only builder hands it over on Friday. The visitor spends nine handover hours across thirteen elements, then a simulated successor runs the site for six weeks and reports what still works. One element cannot be saved under any choice, and its card says why.
+- [Merge Court](https://douglascirillo.com/merge-court/): a fictional retailer stitching fourteen customer records from three channels into single profiles. The fourteen records belong to eight people. The visitor sets seven merge rules, and the court names each false merge and missed merge the rules produce as a case. No setting of the rules gets all fourteen records right; the best possible result is exactly one error.
 
 ## Key points
 
