@@ -560,7 +560,7 @@ Lindblad Expeditions - National Geographic. The testing program ran against the 
 
 Within about eight months of my start: bookings up 30%, booking funnel completion up 82%, qualified leads up 40%. [Read the case study](https://douglascirillo.com/case-studies/lindblad-expeditions/).
 
-A Place for Mom. The stack carried Optimizely for experimentation and Amplitude for analytics, and user testing informed the navigation and content decisions in the rebuild I led. The diagnosis underneath was the settled one: a platform and governance problem, with schema and structure inconsistent from page to page, so quality varied and search engines read the inconsistency. Organic share rose from 26% to 68%. [Read the case study](https://douglascirillo.com/case-studies/a-place-for-mom/).
+A Place for Mom. The stack carried Optimizely for experimentation and Amplitude for analytics, and user testing informed the navigation and content decisions in the rebuild I led. The diagnosis underneath was the settled one: equal parts a content problem and an architecture problem, with schema and structure inconsistent from page to page, so quality varied and search engines read the inconsistency. Organic share rose from 26% to 68%. [Read the case study](https://douglascirillo.com/case-studies/a-place-for-mom/).
 
 A+E Networks. From Gangverk, I directed the History.com replatform with unified event tracking built in, and Amplitude, which A+E already ran, as the measurement layer. A+E adopted the architecture as its migration standard. There was no experimentation program at A+E; the contribution was instrumentation that every following build could share. [Read the case study](https://douglascirillo.com/case-studies/ae-networks/).
 
