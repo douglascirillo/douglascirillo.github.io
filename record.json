@@ -148,18 +148,6 @@
    "verified": "2026-11-14"
   },
   {
-   "id": "sothebys-segment-scale",
-   "claim": "At Sotheby's, Twilio Segment was configured across 23 systems, with about 400 million API calls a month.",
-   "class": "fact",
-   "source": "https://douglascirillo.com/case-studies/sothebys/",
-   "anchor": "directed-h",
-   "evidence": "Segment was configured across 23 systems, with about 400 million API calls a month. Corroborated: the Twilio Segment customer story on Sotheby's (https://customers.twilio.com/en-us/sothebys), a segment Douglas Cirillo helped coauthor, covers this Segment implementation and Gangverk's partner role on it (T1-K15, twin cycle 1, 2026-11-17).",
-   "context": "Sotheby's, 2017-2020",
-   "attribution": "Directed the implementation",
-   "status": "approved",
-   "verified": "2026-11-14"
-  },
-  {
    "id": "sothebys-twilio-email-spend",
    "claim": "Sotheby's email registrants accounted for over $1 billion in annual spending.",
    "class": "fact",
@@ -249,18 +237,6 @@
    "evidence": "SEO market share rose from 26% to 68%.",
    "context": "A Place for Mom, VP Digital Product Management, 2020-2021",
    "attribution": "Led the rebuild",
-   "status": "approved",
-   "verified": "2026-11-14"
-  },
-  {
-   "id": "apfm-team",
-   "claim": "At A Place for Mom, Douglas Cirillo grew the team from 3 to more than 20 people, internal and external, running a $6M annual portfolio.",
-   "class": "fact",
-   "source": "https://douglascirillo.com/case-studies/a-place-for-mom/",
-   "anchor": "rebuilt-h",
-   "evidence": "Growing the team from 3 to more than 20 across internal and external staff, running a $6M annual portfolio.",
-   "context": "A Place for Mom, 2020-2021",
-   "attribution": "Led",
    "status": "approved",
    "verified": "2026-11-14"
   },
