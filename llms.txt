@@ -11,8 +11,8 @@
 ## Case studies
 
 - [Lindblad Expeditions - National Geographic: rebuilding the booking engine](https://douglascirillo.com/case-studies/lindblad-expeditions/): within eight months of the replatform, bookings up 30%, booking funnel completion up 82%, qualified leads up 40%. Team of 10, $5M portfolio. Webby Honoree.
-- [Sotheby's: building the growth stack for a 275-year-old auction house](https://douglascirillo.com/case-studies/sothebys/): organic traffic up 167%, search click-through up 48.7%, sessions up 90%, unique visitors up 119%. The CDP was an integral contributor to the organic growth; the whole stack had to work together.
-- [A Place for Mom](https://douglascirillo.com/case-studies/a-place-for-mom/): SEO market share from 26% to 68%. The decline was diagnosed as equal parts content problem and architecture problem.
+- [Sotheby's: building the growth stack for a 275-year-old auction house](https://douglascirillo.com/case-studies/sothebys/): organic traffic up 167%, on-site search click-through up 48.7%, sessions up 90%, unique visitors up 119%. The CDP was an integral contributor to the organic growth; the whole stack had to work together.
+- [A Place for Mom](https://douglascirillo.com/case-studies/a-place-for-mom/): organic share from 26% to 68%. The decline was diagnosed as equal parts content problem and architecture problem.
 - [Madison Square Garden: building the digital product function](https://douglascirillo.com/case-studies/madison-square-garden/): one operating model across 29+ websites and 4+ native apps, a $4M replatform. Digital ticket sales for the Rockettes and Radio City Music Hall grew 400% (that scope only). MSG GO was a New York Emmy nominee for Technical Achievement.
 - [A+E Networks: the History.com replatform](https://douglascirillo.com/case-studies/ae-networks/): complete redesign and replatform of History.com in four months, directed from Gangverk; the architecture was adopted by A+E Networks as its migration standard across brands.
 - [Gangverk: building the go-to-market](https://douglascirillo.com/case-studies/gangverk/): client brands grown from 1 to more than 60, with revenue targets and hiring authority; no pricing authority.
@@ -54,7 +54,7 @@ Every article and case study on the site opens with an AI-generated key points b
 ## Record pages
 
 - [The record](https://douglascirillo.com/record/): the full record in one place, employer by employer, with the settled figures and the case studies behind them.
-- [Organic search decline](https://douglascirillo.com/record/organic-search-decline/): the record page for an organic search decline, built on the A Place for Mom case: equal parts content problem and architecture problem, SEO share from 26% to 68%.
+- [Organic search decline](https://douglascirillo.com/record/organic-search-decline/): the record page for an organic search decline, built on the A Place for Mom case: equal parts content problem and architecture problem, organic share from 26% to 68%.
 
 ## Machine-readable record
 
