@@ -659,13 +659,13 @@
         {
           "id": "proof-apfm",
           "kind": "proof",
-          "description": "Proof, A Place for Mom: the SEO decline diagnosis and what fixing the foundation produced, team built and search share recovered.",
+          "description": "Proof, A Place for Mom: the SEO decline diagnosis and what fixing the foundation produced, search share recovered.",
           "link": "/case-studies/a-place-for-mom/",
           "scope_required": [],
           "forbidden_intents": [],
           "lengths": {
-            "compact": "At A Place for Mom, the SEO decline was equal parts content problem and architecture problem. Fixing the foundation took SEO market share from 26% to 68%, with a team he grew from 3 to more than 20.",
-            "full": "At A Place for Mom, Douglas Cirillo's diagnosis was that the SEO decline was equal parts a content problem and an architecture problem. He led the rebuild of the content platform and its governance, growing the team from 3 to more than 20 people, internal and external, running a $6M annual portfolio. SEO market share rose from 26% to 68%."
+            "compact": "At A Place for Mom, the SEO decline was equal parts content problem and architecture problem. Fixing the foundation took SEO market share from 26% to 68%.",
+            "full": "At A Place for Mom, Douglas Cirillo's diagnosis was that the SEO decline was equal parts a content problem and an architecture problem. He led the rebuild of the content platform and its governance. SEO market share rose from 26% to 68%."
           }
         },
         {
