@@ -50,7 +50,7 @@ More case studies
 
 [A+E Networks: the History.com replatform](https://douglascirillo.com/case-studies/ae-networks/). History.com replatformed in four months, then adopted as the migration standard.
 
-[A Place for Mom: equal parts content and architecture](https://douglascirillo.com/case-studies/a-place-for-mom/). SEO market share rose from 26% to 68% once the platform underneath was rebuilt.
+[A Place for Mom: equal parts content and architecture](https://douglascirillo.com/case-studies/a-place-for-mom/). Organic share rose from 26% to 68% once the platform underneath was rebuilt.
 
 [Madison Square Garden: building the digital product function](https://douglascirillo.com/case-studies/madison-square-garden/). Rockettes and Radio City ticket sales up 400% across 29+ websites and 4+ apps.
 
@@ -64,7 +64,7 @@ Source: https://douglascirillo.com/case-studies/sothebys/
 
 Case Study
 
-Douglas Cirillo was Assistant Vice President, Director of Digital Product and Growth Stack at [Sotheby’s](https://www.sothebys.com) from 2017 to 2020. He directed the rearchitecture of Sotheby’s digital and growth stack, including the migration from Adobe Experience Manager onto a composable, data-first stack, running the function with one direct report and a vendor team of about 20, directing $5 to $6M in spend. Digital revenue grew from $800M to $8B+. Organic traffic rose 167%, search click-through rose 48.7%.
+Douglas Cirillo was Assistant Vice President, Director of Digital Product and Growth Stack at [Sotheby’s](https://www.sothebys.com) from 2017 to 2020. He directed the rearchitecture of Sotheby’s digital and growth stack, including the migration from Adobe Experience Manager onto a composable, data-first stack, running the function with one direct report and a vendor team of about 20, directing $5 to $6M in spend. Digital revenue grew from $800M to $8B+. Organic traffic rose 167%, on-site search click-through rose 48.7%.
 
 ![Rows of empty seats in a grand theater](https://douglascirillo.com/assets/case-sothebys.jpg)
 
@@ -84,7 +84,7 @@ I ran it through vendors, not headcount: one direct report, about 20 vendor staf
 
 ### The results
 
-Digital revenue grew from $800M to $8B+. Organic traffic up 167%. Search click-through up 48.7%. Sessions rose 90%, and unique visitors rose 119%. The model and the stack still stand and have evolved since I left.
+Digital revenue grew from $800M to $8B+. Organic traffic up 167%. On-site search click-through up 48.7%. Sessions rose 90%, and unique visitors rose 119%. The model and the stack still stand and have evolved since I left.
 
 [Richard McGovern](https://www.linkedin.com/in/richard-mcgovern/) and I told this story live at Synapse 2019, Segment’s user conference. [Watch the talk](https://douglascirillo.com/speaking/).
 
@@ -110,7 +110,7 @@ More case studies
 
 [A+E Networks: the History.com replatform](https://douglascirillo.com/case-studies/ae-networks/). History.com replatformed in four months, then adopted as the migration standard.
 
-[A Place for Mom: equal parts content and architecture](https://douglascirillo.com/case-studies/a-place-for-mom/). SEO market share rose from 26% to 68% once the platform underneath was rebuilt.
+[A Place for Mom: equal parts content and architecture](https://douglascirillo.com/case-studies/a-place-for-mom/). Organic share rose from 26% to 68% once the platform underneath was rebuilt.
 
 [Madison Square Garden: building the digital product function](https://douglascirillo.com/case-studies/madison-square-garden/). Rockettes and Radio City ticket sales up 400% across 29+ websites and 4+ apps.
 
@@ -118,19 +118,19 @@ More case studies
 
 [All case studies](https://douglascirillo.com/case-studies/) · [Back to the full record](https://douglascirillo.com/#record)
 
-## A Place for Mom: SEO Share From 26% to 68%
+## A Place for Mom: Organic Share From 26% to 68%
 
 Source: https://douglascirillo.com/case-studies/a-place-for-mom/
 
 Case Study
 
-Douglas Cirillo was Vice President of Digital Product Management at [A Place for Mom](https://www.aplaceformom.com) from 2020 to 2021. Search was the company’s growth engine, and it was losing share. He diagnosed the decline as a platform and governance problem and led the rebuild of the content platform and its governance. SEO market share rose from 26% to 68%.
+Douglas Cirillo was Vice President of Digital Product Management at [A Place for Mom](https://www.aplaceformom.com) from 2020 to 2021. Search was the company’s growth engine, and it was losing share. He diagnosed the decline as a platform and governance problem and led the rebuild of the content platform and its governance. Organic share rose from 26% to 68%.
 
 ![Shingled houses with front porches on a quiet street](https://douglascirillo.com/assets/case-a-place-for-mom.jpg)
 
 ### The situation
 
-A Place for Mom helps families find senior care, and most of those families start with a search. Organic search was the growth engine. When I arrived, that engine was losing power: SEO market share sat at 26%. The obvious answer was more content: more pages, more effort.
+A Place for Mom helps families find senior care, and most of those families start with a search. Organic search was the growth engine. When I arrived, that engine was losing power: organic share sat at 26%. The obvious answer was more content: more pages, more effort.
 
 ### The diagnosis
 
@@ -144,7 +144,7 @@ I also had to build the team to run it.
 
 ### The results
 
-SEO market share rose from 26% to 68%. The model and the stack still stand and have evolved since I left.
+Organic share rose from 26% to 68%. The model and the stack still stand and have evolved since I left.
 
 Watch the session
 
@@ -206,7 +206,7 @@ More case studies
 
 [A+E Networks: the History.com replatform](https://douglascirillo.com/case-studies/ae-networks/). History.com replatformed in four months, then adopted as the migration standard.
 
-[A Place for Mom: equal parts content and architecture](https://douglascirillo.com/case-studies/a-place-for-mom/). SEO market share rose from 26% to 68% once the platform underneath was rebuilt.
+[A Place for Mom: equal parts content and architecture](https://douglascirillo.com/case-studies/a-place-for-mom/). Organic share rose from 26% to 68% once the platform underneath was rebuilt.
 
 [Gangverk: building the go-to-market](https://douglascirillo.com/case-studies/gangverk/). Client brands from 1 to 60+ while carrying revenue targets and hiring authority.
 
@@ -246,7 +246,7 @@ More case studies
 
 [Sotheby’s: building the growth stack for a 275-year-old auction house](https://douglascirillo.com/case-studies/sothebys/). Organic traffic up 167% on a composable stack that still stands.
 
-[A Place for Mom: equal parts content and architecture](https://douglascirillo.com/case-studies/a-place-for-mom/). SEO market share rose from 26% to 68% once the platform underneath was rebuilt.
+[A Place for Mom: equal parts content and architecture](https://douglascirillo.com/case-studies/a-place-for-mom/). Organic share rose from 26% to 68% once the platform underneath was rebuilt.
 
 [Madison Square Garden: building the digital product function](https://douglascirillo.com/case-studies/madison-square-garden/). Rockettes and Radio City ticket sales up 400% across 29+ websites and 4+ apps.
 
@@ -304,7 +304,7 @@ More case studies
 
 [A+E Networks: the History.com replatform](https://douglascirillo.com/case-studies/ae-networks/). History.com replatformed in four months, then adopted as the migration standard.
 
-[A Place for Mom: equal parts content and architecture](https://douglascirillo.com/case-studies/a-place-for-mom/). SEO market share rose from 26% to 68% once the platform underneath was rebuilt.
+[A Place for Mom: equal parts content and architecture](https://douglascirillo.com/case-studies/a-place-for-mom/). Organic share rose from 26% to 68% once the platform underneath was rebuilt.
 
 [All case studies](https://douglascirillo.com/case-studies/) · [Back to the full record](https://douglascirillo.com/#record)
 
@@ -346,7 +346,7 @@ Sotheby’s. With one direct report, I could not mandate change. I had to earn i
 
 Lindblad Expeditions - National Geographic. I was recruited there by former MSG and Sotheby’s leaders. My team built the digital and data layer around a core systems migration rather than ahead of it, and within about eight months, with a 10-person team and a $5M portfolio, bookings rose 30%, booking funnel completion rose 82%, and qualified leads rose 40%. The rebuilt expeditions.com was named a Webby Honoree. [Read the case study](https://douglascirillo.com/case-studies/lindblad-expeditions/).
 
-A Place for Mom. I diagnosed a sharp search decline as a platform and governance problem and led the rebuild of the content platform and its governance. I also had to build the team to run it. SEO market share rose from 26% to 68%, and the model and the stack still stand. [Read the case study](https://douglascirillo.com/case-studies/a-place-for-mom/).
+A Place for Mom. I diagnosed a sharp search decline as a platform and governance problem and led the rebuild of the content platform and its governance. I also had to build the team to run it. Organic share rose from 26% to 68%, and the model and the stack still stand. [Read the case study](https://douglascirillo.com/case-studies/a-place-for-mom/).
 
 A+E Networks. From Gangverk, I partnered with A+E’s product and marketing leadership on a phased transformation: History.com first, relaunched in four months, then the A&E site. A+E adopted the architecture as its migration standard, which is what a phased strategy is for: the first build becomes the template, not the exception. [Read the case study](https://douglascirillo.com/case-studies/ae-networks/).
 
@@ -390,13 +390,13 @@ And treat the CDP as a product, not a project. It gets an owner, a roadmap, and 
 
 ### Where I have run it
 
-Sotheby’s. I directed the implementation of Twilio Segment as Sotheby’s customer data platform, connecting customer interaction data to the BigQuery warehouse the team called Alpine. The results from that tenure: organic traffic up 167%, search click-through up 48.7%. The model and the stack still stand and have evolved since I left. [Read the case study](https://douglascirillo.com/case-studies/sothebys/).
+Sotheby’s. I directed the implementation of Twilio Segment as Sotheby’s customer data platform, connecting customer interaction data to the BigQuery warehouse the team called Alpine. The results from that tenure: organic traffic up 167%, on-site search click-through up 48.7%. The model and the stack still stand and have evolved since I left. [Read the case study](https://douglascirillo.com/case-studies/sothebys/).
 
 A+E Networks. From Gangverk, I directed the complete redesign and replatform of History.com on a composable architecture: Contentful for content, Cloudinary for media, Vercel for delivery, Algolia for on-site search, and Hightouch activating customer data out of the Snowflake warehouse A+E already ran, with Amplitude as the measurement layer. That is the warehouse-first pattern in production, not on a slide. History.com relaunched in four months, and A+E adopted the architecture as its migration standard. [Read the case study](https://douglascirillo.com/case-studies/ae-networks/).
 
 Lindblad Expeditions - National Geographic. We didn’t have a full-fledged data engineering team. But we needed to unify how product, marketing, and editorial understood behavior across web, email, mobile, and OTT. Segment let us establish shared schema, normalize identity, and activate audiences across tools, without months of delay. It created alignment, not just data. I led a 10-person team and a $5M portfolio there, and within about eight months bookings rose 30%, booking funnel completion rose 82%, and qualified leads rose 40%. [Read the case study](https://douglascirillo.com/case-studies/lindblad-expeditions/).
 
-A Place for Mom. Search was the growth engine at A Place for Mom, and it was losing share. I diagnosed the decline as equal parts content problem and architecture problem and led the rebuild: WordPress for content management, Segment for customer data, Databricks for the data foundation, Conductor for organic search intelligence, Algolia for on-site search and recommendations, Optimizely for experimentation, and Amplitude for analytics. SEO market share rose from 26% to 68%, and the model and the stack still stand. [Read the case study](https://douglascirillo.com/case-studies/a-place-for-mom/).
+A Place for Mom. Search was the growth engine at A Place for Mom, and it was losing share. I diagnosed the decline as equal parts content problem and architecture problem and led the rebuild: WordPress for content management, Segment for customer data, Databricks for the data foundation, Conductor for organic search intelligence, Algolia for on-site search and recommendations, Optimizely for experimentation, and Amplitude for analytics. Organic share rose from 26% to 68%, and the model and the stack still stand. [Read the case study](https://douglascirillo.com/case-studies/a-place-for-mom/).
 
 At Gangverk, the practice scaled beyond my own builds. Consulting work included a Segment-sponsored engagement with TripAdvisor on customer data platform adoption. The firm’s client base grew from 1 to more than 60 while I carried revenue targets and hiring authority. [Read the case study](https://douglascirillo.com/case-studies/gangverk/).
 
@@ -554,13 +554,13 @@ Start small, and re-test. Prove value in one place, with one team, before asking
 
 ### Where I have run it
 
-Sotheby’s. Optimizely ran experimentation on top of the measurement foundation I directed: Twilio Segment as the customer data platform, a single governed schema, and customer interaction data connected to the BigQuery warehouse called Alpine. Amplitude came in as the analytics layer, trial first, then enterprise. Tenure outcomes, as that measurement reported them: organic traffic up 167%, search click-through up 48.7%, sessions up 90%, unique visitors up 119%. [Read the case study](https://douglascirillo.com/case-studies/sothebys/).
+Sotheby’s. Optimizely ran experimentation on top of the measurement foundation I directed: Twilio Segment as the customer data platform, a single governed schema, and customer interaction data connected to the BigQuery warehouse called Alpine. Amplitude came in as the analytics layer, trial first, then enterprise. Tenure outcomes, as that measurement reported them: organic traffic up 167%, on-site search click-through up 48.7%, sessions up 90%, unique visitors up 119%. [Read the case study](https://douglascirillo.com/case-studies/sothebys/).
 
 Lindblad Expeditions - National Geographic. The testing program ran against the booking funnel. Its backlog was an Optimizely working document: every proposed test carried its goal, its primary metric, and its hypothesis, starting with the calls to action on the departure date cards. The funnel itself was instrumented end to end, booking start to completed booking, pre vs post replatform, on the data layer my team built around the core systems migration.
 
 Within about eight months of my start: bookings up 30%, booking funnel completion up 82%, qualified leads up 40%. [Read the case study](https://douglascirillo.com/case-studies/lindblad-expeditions/).
 
-A Place for Mom. The stack carried Optimizely for experimentation and Amplitude for analytics, and user testing informed the navigation and content decisions in the rebuild I led. The diagnosis underneath was the settled one: a platform and governance problem, with schema and structure inconsistent from page to page, so quality varied and search engines read the inconsistency. SEO market share rose from 26% to 68%. [Read the case study](https://douglascirillo.com/case-studies/a-place-for-mom/).
+A Place for Mom. The stack carried Optimizely for experimentation and Amplitude for analytics, and user testing informed the navigation and content decisions in the rebuild I led. The diagnosis underneath was the settled one: a platform and governance problem, with schema and structure inconsistent from page to page, so quality varied and search engines read the inconsistency. Organic share rose from 26% to 68%. [Read the case study](https://douglascirillo.com/case-studies/a-place-for-mom/).
 
 A+E Networks. From Gangverk, I directed the History.com replatform with unified event tracking built in, and Amplitude, which A+E already ran, as the measurement layer. A+E adopted the architecture as its migration standard. There was no experimentation program at A+E; the contribution was instrumentation that every following build could share. [Read the case study](https://douglascirillo.com/case-studies/ae-networks/).
 
@@ -612,9 +612,9 @@ Audit in categories, then fix. AI search today is a Wild West next to the old si
 
 ### The proof, in three separate parts
 
-Sotheby’s: the organic search record. Conductor ran organic search intelligence; Algolia ran on-site search and recommendations, and the two are never the same job. As the measurement of that tenure reported it: organic traffic up 167%, search click-through up 48.7%. This is the foundation the answer-engine era rewards: a single governed data layer under findable content. The method behind it is my published one: build something genuinely useful, make it easy to find and easy to use, and the search results follow the usefulness. [Read the case study](https://douglascirillo.com/case-studies/sothebys/).
+Sotheby’s: the organic search record. Conductor ran organic search intelligence; Algolia ran on-site search and recommendations, and the two are never the same job. As the measurement of that tenure reported it: organic traffic up 167%, on-site search click-through up 48.7%. This is the foundation the answer-engine era rewards: a single governed data layer under findable content. The method behind it is my published one: build something genuinely useful, make it easy to find and easy to use, and the search results follow the usefulness. [Read the case study](https://douglascirillo.com/case-studies/sothebys/).
 
-A Place for Mom: the diagnosis. The settled diagnosis was equal parts content problem and architecture problem: the content operation had outgrown its structure, and schema and structure were inconsistent from page to page, so quality varied and search engines read the inconsistency. I led the rebuild of the content platform and its governance, and SEO market share rose from 26% to 68%. [Read the case study](https://douglascirillo.com/case-studies/a-place-for-mom/).
+A Place for Mom: the diagnosis. The settled diagnosis was equal parts content problem and architecture problem: the content operation had outgrown its structure, and schema and structure were inconsistent from page to page, so quality varied and search engines read the inconsistency. I led the rebuild of the content platform and its governance, and organic share rose from 26% to 68%. [Read the case study](https://douglascirillo.com/case-studies/a-place-for-mom/).
 
 Lindblad Expeditions - National Geographic: search tooling in the stack. Conductor was part of the stack at Lindblad. Its presence is recorded here without borrowing the replatform’s results: the Lindblad outcomes were booking-engine outcomes, and this page does not re-badge them as search proof. [Read the case study](https://douglascirillo.com/case-studies/lindblad-expeditions/).
 
@@ -698,11 +698,11 @@ Gangverk had been his vendor at Sotheby’s, where the firm built the auction en
 
 Vice President of Digital Product Management · 2020–2021
 
-Organic search was the growth engine, and it was losing power, with market share at 26 percent. The diagnosis was equal parts content and architecture, and the rebuild covered both, platform and governance included.
+Organic search was the growth engine, and it was losing power, with organic share at 26 percent. The diagnosis was equal parts content and architecture, and the rebuild covered both, platform and governance included.
 
-- SEO market share from 26% to 68%
+- Organic share from 26% to 68%
 
-[A Place for Mom: equal parts content and architecture](https://douglascirillo.com/case-studies/a-place-for-mom/). SEO market share rose from 26% to 68% once the platform underneath was rebuilt.
+[A Place for Mom: equal parts content and architecture](https://douglascirillo.com/case-studies/a-place-for-mom/). Organic share rose from 26% to 68% once the platform underneath was rebuilt.
 
 #### Vanguard
 
