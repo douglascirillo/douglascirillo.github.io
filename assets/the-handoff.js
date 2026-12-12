@@ -234,6 +234,12 @@
     $("results-list").innerHTML = html;
     $("results-note").textContent = "";
     renderDebrief(results, baseline);
+    if (window.DCLabShare) {
+      var coreShort = results.filter(function (r) { return r.element.core && !r.full; }).length;
+      window.DCLabShare.render($("handoff-share"), "handoff", {
+        full: fullCount(results), complete: isComplete(results), coreShort: coreShort
+      });
+    }
     $("handoff-results").hidden = false;
     $("handoff-debrief").hidden = false;
   }
