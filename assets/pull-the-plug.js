@@ -161,6 +161,7 @@
   var TASK_A_ID="obj-01", TASK_B_ID="obj-02";
   var TASK_ONE_QUERY="brass lamp";
   var started=false, pulled=false, completed=false, taskOneQuery=TASK_ONE_QUERY;
+  var revealTwoUsed=false;
   function track(name, props){
     try{ if(window.amplitude && typeof window.amplitude.track==="function"){ window.amplitude.track(name, props||{page:"/pull-the-plug/"}); } }catch(e){}
   }
@@ -196,8 +197,8 @@
       if(id===TASK_A_ID){ setStatus("Task one complete. That is the right object. You can pull the plug now."); var btn=$("pull-plug"); if(btn){ btn.disabled=false; btn.focus(); } var sec=$("stage-plug"); if(sec) sec.hidden=false; }
       else setStatus("That is not the object described. Keep looking.");
     }
-    function pickFallback(id){
-      if(id===TASK_B_ID){ if(!completed){ completed=true; track("Plug Fallback Completed",{page:"/pull-the-plug/"}); } setStatus("Task two complete. That is the right object."); var d=$("stage-debrief"); if(d){ d.hidden=false; d.scrollIntoView(); } buildCompare(); }
+    function pickFallback(id, route){
+      if(id===TASK_B_ID){ if(!completed){ completed=true; track("Plug Fallback Completed",{page:"/pull-the-plug/"}); } setStatus("Task two complete. That is the right object."); var d=$("stage-debrief"); if(d){ d.hidden=false; d.scrollIntoView(); } buildCompare(); if(window.DCLabShare){ window.DCLabShare.render($("plug-share"), "plug", { route: route || "search", peeked: revealTwoUsed && route!=="reveal" }); } }
       else setStatus("That is not the object described. Keep looking. Try a single title word or the browse index.");
     }
     function revealTarget(containerId, targetId, onPick){
@@ -209,7 +210,7 @@
     var stuckOne=$("stuck-one");
     if(stuckOne) stuckOne.addEventListener("click",function(){ revealTarget("stuck-one-result",TASK_A_ID,pickProvider); });
     var stuckTwo=$("stuck-two");
-    if(stuckTwo) stuckTwo.addEventListener("click",function(){ revealTarget("stuck-two-result",TASK_B_ID,pickFallback); });
+    if(stuckTwo) stuckTwo.addEventListener("click",function(){ revealTwoUsed=true; revealTarget("stuck-two-result",TASK_B_ID,function(id){ pickFallback(id,"reveal"); }); });
     var pullBtn=$("pull-plug");
     if(pullBtn) pullBtn.addEventListener("click",function(){
       if(pulled) return; pulled=true; track("Plug Pulled",{page:"/pull-the-plug/"});
@@ -225,14 +226,14 @@
     function doFallback(){
       var out=fallbackSearch(fbInput.value);
       var note= out.total>12 ? ("first 12 of "+out.total) : (out.total? out.total+" result(s)" : "No results. The fallback matches titles only, exactly as typed.");
-      renderResults(fbResults, out.results, pickFallback, note);
+      renderResults(fbResults, out.results, function(id){ pickFallback(id,"search"); }, note);
     }
     if(fbForm) fbForm.addEventListener("submit",function(e){ e.preventDefault(); doFallback(); });
     function renderBrowse(){
       var azEl=$("browse-az"), byEl=$("browse-by-gallery"); var idx=browseIndex();
       if(azEl){ azEl.innerHTML=idx.az.map(function(o){ return "<li><button type=\"button\" class=\"ptp-browse-btn\" data-browse-pick=\""+esc(o.id)+"\">"+esc(o.title)+"</button></li>"; }).join(""); }
       if(byEl){ var html=""; Object.keys(idx.byGallery).sort().forEach(function(g){ html+="<h3>"+esc(g)+"</h3><ul>"+idx.byGallery[g].map(function(o){ return "<li><button type=\"button\" class=\"ptp-browse-btn\" data-browse-pick=\""+esc(o.id)+"\">"+esc(o.title)+"</button></li>"; }).join("")+"</ul>"; }); byEl.innerHTML=html; }
-      document.querySelectorAll("[data-browse-pick]").forEach(function(b){ b.addEventListener("click",function(){ pickFallback(b.getAttribute("data-browse-pick")); }); });
+      document.querySelectorAll("[data-browse-pick]").forEach(function(b){ b.addEventListener("click",function(){ pickFallback(b.getAttribute("data-browse-pick"),"browse"); }); });
     }
     renderBrowse();
     function buildCompare(){
