@@ -1,0 +1,547 @@
+{
+ "figures": [
+  {
+   "allowed_wording": "Digital revenue grew from $800M to $8B+.",
+   "cited_on": [
+    {
+     "label": "Sotheby's case study",
+     "url": "/case-studies/sothebys/"
+    }
+   ],
+   "company": "Sotheby's",
+   "figure": "$800M to $8B+",
+   "id": "sothebys-revenue",
+   "refused": [
+    "Revenue grew from $800M to $8B+.",
+    "Sotheby's total revenue grew from $800M to $8B+.",
+    "Digital revenue of $8B+ a year."
+   ],
+   "scope": "Digital revenue at Sotheby's across Douglas's tenure there. The figure tracks the digital business only.",
+   "source_label": "Sotheby's case study, The results",
+   "source_url": "https://douglascirillo.com/case-studies/sothebys/#results-h",
+   "verified": "2026-12-12",
+   "tokens": [
+    "$800M"
+   ],
+   "source_quote": "Digital revenue grew from $800M to $8B+"
+  },
+  {
+   "allowed_wording": "Organic traffic rose 167%.",
+   "cited_on": [
+    {
+     "label": "Sotheby's case study",
+     "url": "/case-studies/sothebys/"
+    },
+    {
+     "label": "Home",
+     "url": "/"
+    },
+    {
+     "label": "Speaking and media",
+     "url": "/speaking/"
+    },
+    {
+     "label": "Practice, composable martech and customer data",
+     "url": "/practice/composable-martech-and-customer-data/"
+    },
+    {
+     "label": "Practice, experimentation and measurement",
+     "url": "/practice/experimentation-and-measurement/"
+    },
+    {
+     "label": "Practice, AI readiness and answer discoverability",
+     "url": "/practice/ai-readiness-and-answer-discoverability/"
+    },
+    {
+     "label": "Practice, digital experience strategy",
+     "url": "/practice/digital-experience-strategy/"
+    }
+   ],
+   "company": "Sotheby's",
+   "figure": "+167%",
+   "id": "sothebys-organic-traffic",
+   "refused": [
+    "Search traffic rose 167%.",
+    "The CDP drove organic traffic up 167%.",
+    "Traffic rose 167% across every channel."
+   ],
+   "scope": "Organic search traffic at Sotheby's. The customer data platform was integral to the program, alongside Conductor for organic search intelligence and Brightspot as the content platform. No single tool owns this number.",
+   "source_label": "Sotheby's case study, The results",
+   "source_url": "https://douglascirillo.com/case-studies/sothebys/#results-h",
+   "verified": "2026-12-12",
+   "tokens": [
+    "167%"
+   ],
+   "source_quote": "Organic traffic rose 167%"
+  },
+  {
+   "allowed_wording": "On-site search click-through rose 48.7%.",
+   "cited_on": [
+    {
+     "label": "Sotheby's case study",
+     "url": "/case-studies/sothebys/"
+    },
+    {
+     "label": "Home",
+     "url": "/"
+    },
+    {
+     "label": "Speaking and media",
+     "url": "/speaking/"
+    },
+    {
+     "label": "Practice, composable martech and customer data",
+     "url": "/practice/composable-martech-and-customer-data/"
+    },
+    {
+     "label": "Practice, experimentation and measurement",
+     "url": "/practice/experimentation-and-measurement/"
+    },
+    {
+     "label": "Practice, AI readiness and answer discoverability",
+     "url": "/practice/ai-readiness-and-answer-discoverability/"
+    }
+   ],
+   "company": "Sotheby's",
+   "figure": "+48.7%",
+   "id": "sothebys-search-ctr",
+   "refused": [
+    "Search click-through rose 48.7%.",
+    "Conversion rose 48.7%.",
+    "Search revenue rose 48.7%."
+   ],
+   "scope": "Click-through on Sotheby's own site search, run on Algolia and measured on-domain since the end of 2018. It belongs to on-site search alone, and it never merges with the organic traffic figure into one search number.",
+   "source_label": "Sotheby's case study, The results",
+   "source_url": "https://douglascirillo.com/case-studies/sothebys/#results-h",
+   "verified": "2026-12-12",
+   "tokens": [
+    "48.7%"
+   ],
+   "source_quote": "search click-through rose 48.7%"
+  },
+  {
+   "allowed_wording": "Sessions rose 90%.",
+   "cited_on": [
+    {
+     "label": "Sotheby's case study",
+     "url": "/case-studies/sothebys/"
+    },
+    {
+     "label": "Practice, experimentation and measurement",
+     "url": "/practice/experimentation-and-measurement/"
+    }
+   ],
+   "company": "Sotheby's",
+   "figure": "+90%",
+   "id": "sothebys-sessions",
+   "refused": [
+    "Traffic doubled.",
+    "Visitors rose 90%.",
+    "Engagement rose 90%."
+   ],
+   "scope": "Sessions on Sotheby's site, across the same tenure as the results it is published with.",
+   "source_label": "Sotheby's case study, The results",
+   "source_url": "https://douglascirillo.com/case-studies/sothebys/#results-h",
+   "verified": "2026-12-12",
+   "tokens": [
+    "rose 90%",
+    "up 90%"
+   ],
+   "source_quote": "Sessions rose 90%"
+  },
+  {
+   "allowed_wording": "Unique visitors rose 119%.",
+   "cited_on": [
+    {
+     "label": "Sotheby's case study",
+     "url": "/case-studies/sothebys/"
+    },
+    {
+     "label": "Practice, experimentation and measurement",
+     "url": "/practice/experimentation-and-measurement/"
+    }
+   ],
+   "company": "Sotheby's",
+   "figure": "+119%",
+   "id": "sothebys-unique-visitors",
+   "refused": [
+    "Traffic rose 119%.",
+    "Sessions rose 119%.",
+    "Unique visitors rose 119% in a year."
+   ],
+   "scope": "Unique visitors to Sotheby's site, across the same tenure as the results it is published with.",
+   "source_label": "Sotheby's case study, The results",
+   "source_url": "https://douglascirillo.com/case-studies/sothebys/#results-h",
+   "verified": "2026-12-12",
+   "tokens": [
+    "rose 119%",
+    "up 119%"
+   ],
+   "source_quote": "unique visitors rose 119%"
+  },
+  {
+   "allowed_wording": "The function ran with one direct report and about 20 vendor staff.",
+   "cited_on": [
+    {
+     "label": "Sotheby's case study",
+     "url": "/case-studies/sothebys/"
+    },
+    {
+     "label": "Practice, digital experience strategy",
+     "url": "/practice/digital-experience-strategy/"
+    }
+   ],
+   "company": "Sotheby's",
+   "figure": "One direct report, about 20 vendor staff",
+   "id": "sothebys-staffing",
+   "refused": [
+    "He led a team of 20 at Sotheby's.",
+    "He built a 20-person team.",
+    "He had no direct reports."
+   ],
+   "scope": "How the Sotheby's digital function was staffed. The work ran through vendors, not headcount, with one direct report of his own.",
+   "source_label": "Sotheby's case study",
+   "source_url": "https://douglascirillo.com/case-studies/sothebys/",
+   "verified": "2026-12-12",
+   "tokens": [
+    "about 20 vendor staff"
+   ],
+   "source_quote": "one direct report, about 20 vendor staff"
+  },
+  {
+   "allowed_wording": "Bookings up 30%, within eight months of his start.",
+   "cited_on": [
+    {
+     "label": "Lindblad Expeditions case study",
+     "url": "/case-studies/lindblad-expeditions/"
+    },
+    {
+     "label": "Home",
+     "url": "/"
+    },
+    {
+     "label": "Speaking and media",
+     "url": "/speaking/"
+    },
+    {
+     "label": "Practice, composable martech and customer data",
+     "url": "/practice/composable-martech-and-customer-data/"
+    },
+    {
+     "label": "Practice, experimentation and measurement",
+     "url": "/practice/experimentation-and-measurement/"
+    },
+    {
+     "label": "Practice, digital experience strategy",
+     "url": "/practice/digital-experience-strategy/"
+    }
+   ],
+   "company": "Lindblad Expeditions - National Geographic",
+   "figure": "+30%",
+   "id": "lindblad-bookings",
+   "refused": [
+    "Revenue rose 30%.",
+    "Bookings rose 30% in a year.",
+    "Sales grew 30%."
+   ],
+   "scope": "Bookings at Lindblad Expeditions - National Geographic, inside the first eight months after Douglas started there.",
+   "source_label": "Lindblad Expeditions case study, The results",
+   "source_url": "https://douglascirillo.com/case-studies/lindblad-expeditions/#results-h",
+   "verified": "2026-12-12",
+   "tokens": [
+    "bookings up 30%",
+    "bookings rose 30%"
+   ],
+   "source_quote": "bookings up 30%"
+  },
+  {
+   "allowed_wording": "Booking funnel completion up 82%, within eight months of his start.",
+   "cited_on": [
+    {
+     "label": "Lindblad Expeditions case study",
+     "url": "/case-studies/lindblad-expeditions/"
+    },
+    {
+     "label": "Home",
+     "url": "/"
+    },
+    {
+     "label": "Speaking and media",
+     "url": "/speaking/"
+    },
+    {
+     "label": "Practice, composable martech and customer data",
+     "url": "/practice/composable-martech-and-customer-data/"
+    },
+    {
+     "label": "Practice, experimentation and measurement",
+     "url": "/practice/experimentation-and-measurement/"
+    },
+    {
+     "label": "Practice, digital experience strategy",
+     "url": "/practice/digital-experience-strategy/"
+    }
+   ],
+   "company": "Lindblad Expeditions - National Geographic",
+   "figure": "+82%",
+   "id": "lindblad-funnel",
+   "refused": [
+    "Conversion rose 82%.",
+    "Bookings rose 82%.",
+    "Funnel completion rose 82% in eight weeks."
+   ],
+   "scope": "Completion of the booking funnel, measured from booking start to completed booking, before and after the replatform, inside the same eight months.",
+   "source_label": "Lindblad Expeditions case study, The results",
+   "source_url": "https://douglascirillo.com/case-studies/lindblad-expeditions/#results-h",
+   "verified": "2026-12-12",
+   "tokens": [
+    "82%"
+   ],
+   "source_quote": "Booking funnel completion up 82%, measured from booking start to completed booking"
+  },
+  {
+   "allowed_wording": "Qualified leads up 40%, within eight months of his start.",
+   "cited_on": [
+    {
+     "label": "Lindblad Expeditions case study",
+     "url": "/case-studies/lindblad-expeditions/"
+    },
+    {
+     "label": "Home",
+     "url": "/"
+    },
+    {
+     "label": "Speaking and media",
+     "url": "/speaking/"
+    },
+    {
+     "label": "Practice, experimentation and measurement",
+     "url": "/practice/experimentation-and-measurement/"
+    }
+   ],
+   "company": "Lindblad Expeditions - National Geographic",
+   "figure": "+40%",
+   "id": "lindblad-leads",
+   "refused": [
+    "Leads up 40%.",
+    "Pipeline grew 40%.",
+    "Sales rose 40%."
+   ],
+   "scope": "Qualified leads at Lindblad Expeditions - National Geographic, inside the same eight months.",
+   "source_label": "Lindblad Expeditions case study, The results",
+   "source_url": "https://douglascirillo.com/case-studies/lindblad-expeditions/#results-h",
+   "verified": "2026-12-12",
+   "tokens": [
+    "leads up 40%",
+    "leads rose 40%"
+   ],
+   "source_quote": "Qualified leads up 40%"
+  },
+  {
+   "allowed_wording": "He led a team of 10 and a $5M portfolio across product, analytics, design, and partners.",
+   "cited_on": [
+    {
+     "label": "Lindblad Expeditions case study",
+     "url": "/case-studies/lindblad-expeditions/"
+    },
+    {
+     "label": "Home",
+     "url": "/"
+    },
+    {
+     "label": "Practice, composable martech and customer data",
+     "url": "/practice/composable-martech-and-customer-data/"
+    },
+    {
+     "label": "Practice, digital experience strategy",
+     "url": "/practice/digital-experience-strategy/"
+    }
+   ],
+   "company": "Lindblad Expeditions - National Geographic",
+   "figure": "A team of 10, a $5M portfolio",
+   "id": "lindblad-team-portfolio",
+   "refused": [
+    "He ran a $5M P&L.",
+    "He led a 10-person engineering team.",
+    "He grew the team to 10."
+   ],
+   "scope": "The team spanned product, analytics, design, and partners, and the portfolio is the $5M directed across those areas.",
+   "source_label": "Lindblad Expeditions case study",
+   "source_url": "https://douglascirillo.com/case-studies/lindblad-expeditions/",
+   "verified": "2026-12-12",
+   "tokens": [
+    "$5M"
+   ],
+   "source_quote": "He led a team of 10 and a $5M portfolio"
+  },
+  {
+   "allowed_wording": "The rebuilt expeditions.com was named a 2025 Webby Awards Honoree, Travel and Lifestyle.",
+   "cited_on": [
+    {
+     "label": "Lindblad Expeditions case study",
+     "url": "/case-studies/lindblad-expeditions/"
+    },
+    {
+     "label": "Home",
+     "url": "/"
+    },
+    {
+     "label": "Speaking and media",
+     "url": "/speaking/"
+    },
+    {
+     "label": "Practice, composable martech and customer data",
+     "url": "/practice/composable-martech-and-customer-data/"
+    },
+    {
+     "label": "Practice, digital experience strategy",
+     "url": "/practice/digital-experience-strategy/"
+    }
+   ],
+   "company": "Lindblad Expeditions - National Geographic",
+   "figure": "Webby Honoree",
+   "id": "lindblad-webby",
+   "refused": [
+    "The site won a Webby Award.",
+    "An award-winning booking site.",
+    "Webby Award winner, Travel."
+   ],
+   "scope": "The honor belongs to the rebuilt expeditions.com. Honoree is the Webby tier below Winner, and that is the word the record uses.",
+   "source_label": "Lindblad Expeditions case study",
+   "source_url": "https://douglascirillo.com/case-studies/lindblad-expeditions/",
+   "verified": "2026-12-12",
+   "tokens": [
+    "Webby Honoree"
+   ],
+   "source_quote": "was named a Webby Honoree"
+  },
+  {
+   "allowed_wording": "SEO market share rose from 26% to 68%.",
+   "cited_on": [
+    {
+     "label": "A Place for Mom case study",
+     "url": "/case-studies/a-place-for-mom/"
+    },
+    {
+     "label": "Home",
+     "url": "/"
+    },
+    {
+     "label": "Speaking and media",
+     "url": "/speaking/"
+    },
+    {
+     "label": "The record",
+     "url": "/record/"
+    },
+    {
+     "label": "Practice, composable martech and customer data",
+     "url": "/practice/composable-martech-and-customer-data/"
+    },
+    {
+     "label": "Practice, experimentation and measurement",
+     "url": "/practice/experimentation-and-measurement/"
+    },
+    {
+     "label": "Practice, AI readiness and answer discoverability",
+     "url": "/practice/ai-readiness-and-answer-discoverability/"
+    },
+    {
+     "label": "Practice, digital experience strategy",
+     "url": "/practice/digital-experience-strategy/"
+    }
+   ],
+   "company": "A Place for Mom",
+   "figure": "26% to 68%",
+   "id": "apfm-organic-share",
+   "refused": [
+    "He reclaimed 42 points of share.",
+    "Organic traffic rose 42%.",
+    "SEO grew 68%."
+   ],
+   "scope": "A Place for Mom's share of organic search in its market, stated as the move itself. The decline it reversed was equal parts content problem and architecture problem.",
+   "source_label": "A Place for Mom case study, The results",
+   "source_url": "https://douglascirillo.com/case-studies/a-place-for-mom/#results-h",
+   "verified": "2026-12-12",
+   "tokens": [
+    "26% to 68%"
+   ],
+   "source_quote": "SEO market share rose from 26% to 68%"
+  },
+  {
+   "allowed_wording": "Digital ticket sales for the Rockettes and Radio City Music Hall grew 400%.",
+   "cited_on": [
+    {
+     "label": "Madison Square Garden case study",
+     "url": "/case-studies/madison-square-garden/"
+    },
+    {
+     "label": "Home",
+     "url": "/"
+    },
+    {
+     "label": "Speaking and media",
+     "url": "/speaking/"
+    },
+    {
+     "label": "Practice, digital experience strategy",
+     "url": "/practice/digital-experience-strategy/"
+    }
+   ],
+   "company": "Madison Square Garden",
+   "figure": "+400%",
+   "id": "msg-ticket-sales",
+   "refused": [
+    "Digital ticket sales across MSG grew 400%.",
+    "Ticket sales grew 400%.",
+    "Knicks ticket sales grew 400%."
+   ],
+   "scope": "Two properties only, the Rockettes and Radio City Music Hall. The figure does not extend to the Knicks, the Rangers, the Liberty, or MSG as a whole.",
+   "source_label": "Madison Square Garden case study, The results",
+   "source_url": "https://douglascirillo.com/case-studies/madison-square-garden/#results-h",
+   "verified": "2026-12-12",
+   "tokens": [
+    "grew 400%",
+    "up 400%"
+   ],
+   "source_quote": "Digital ticket sales for the Rockettes and Radio City Music Hall grew 400%"
+  },
+  {
+   "allowed_wording": "MSG GO was a New York Emmy nominee for Technical Achievement.",
+   "cited_on": [
+    {
+     "label": "Madison Square Garden case study",
+     "url": "/case-studies/madison-square-garden/"
+    },
+    {
+     "label": "Home",
+     "url": "/"
+    },
+    {
+     "label": "Speaking and media",
+     "url": "/speaking/"
+    }
+   ],
+   "company": "Madison Square Garden",
+   "figure": "Emmy nominee",
+   "id": "msg-go-emmy",
+   "refused": [
+    "MSG GO won an Emmy.",
+    "Emmy-winning streaming service.",
+    "He won an Emmy at MSG."
+   ],
+   "scope": "A nomination, for the streaming service Douglas led at MSG. The record claims the nomination and nothing past it.",
+   "source_label": "Madison Square Garden case study, The results",
+   "source_url": "https://douglascirillo.com/case-studies/madison-square-garden/#results-h",
+   "verified": "2026-12-12",
+   "tokens": [
+    "Emmy"
+   ],
+   "source_quote": "was a New York Emmy nominee for Technical Achievement"
+  }
+ ],
+ "registry": "The Fence",
+ "rule": "A settled figure with no fence does not render. Every entry carries its only allowed wording, its scope, the source page that states it, the pages allowed to cite it, and the versions it refuses.",
+ "updated": "2026-12-12",
+ "version": 1
+}
