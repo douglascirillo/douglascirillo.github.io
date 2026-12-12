@@ -270,8 +270,22 @@
     $("results-list").innerHTML = html;
     $("results-note").textContent = "";
     renderDebrief(results, baseline);
+    if (window.DCLabShare) {
+      window.DCLabShare.render($("clinic-share"), "clinic", {
+        found: foundCount(results), changed: structureChanged()
+      });
+    }
     $("clinic-results").hidden = false;
     $("clinic-debrief").hidden = false;
+  }
+
+  function structureChanged() {
+    var cur = currentStructure();
+    var def = defaultStructure();
+    if (JSON.stringify(cur.dept) !== JSON.stringify(def.dept)) return true;
+    return ["material", "room", "price"].some(function (g) {
+      return !!cur.facets[g] !== !!def.facets[g];
+    });
   }
 
   function renderDebrief(results, baseline) {
