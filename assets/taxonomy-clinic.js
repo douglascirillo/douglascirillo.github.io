@@ -344,6 +344,7 @@
       html += "<p>The wool rug failed because of its record. The catalog calls it synthetic, so the wool filter believes the catalog. Wrong data, confidently filed, beats good structure whenever a filter trusts it.</p>";
     }
     html += "<p>We built the Sotheby&rsquo;s marketplace bottom up, from taxonomy through front-end presentation and architecture. The taxonomy was the unglamorous layer, and everything above it stood on it.</p>";
+    html += "<p>The thinking behind this exhibit is in the <a href=\"/case-studies/sothebys/\">Sotheby&rsquo;s case study</a>.</p>";
     html += "<p>Reset the catalog and run the shoppers again. They are patient. Real shoppers are not.</p>";
     $("debrief-body").innerHTML = html;
   }
