@@ -44,6 +44,7 @@
 - The record as an MCP server: the published record is also served over MCP at https://b4e3xh3noc.execute-api.us-east-1.amazonaws.com/prod/mcp (read-only tools get_proof, get_stack, get_position, list_essays; inspector and connection details at https://douglascirillo.com/mcp/). Every answer carries its source page and a verbatim or summary label; anything outside the published record is refused. No question text is stored.
 - [The Fence](https://douglascirillo.com/fence/): every settled figure on the site with its only allowed wording, its scope, the pages allowed to cite it, and the versions it refuses. The page builds from a public registry file; a settled figure with no fence does not render.
 - [The Taxonomy Clinic](https://douglascirillo.com/taxonomy-clinic/): a fictional home goods catalog of 169 invented records. The visitor rebuilds its departments and filters, then thirteen simulated shoppers grade the structure on findability alone. One record is unfiled by design and cannot be found under any structure.
+- [The Handoff](https://douglascirillo.com/the-handoff/): a fictional ferry booking site whose only builder hands it over on Friday. The visitor spends nine handover hours across thirteen elements, then a simulated successor runs the site for six weeks and reports what still works. One element cannot be saved under any choice, and its card says why.
 
 ## Key points
 
