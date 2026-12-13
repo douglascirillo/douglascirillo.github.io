@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+<title>Observations from the Middle Seat</title>
+<link>https://douglascirillo.com/writing/</link>
+<description>Essays by Douglas Cirillo on building digital functions, data first and AI second, and the human side of leading the work.</description>
+<language>en-us</language>
+<lastBuildDate>Fri, 11 Dec 2026 14:00:00 +0000</lastBuildDate>
+<atom:link href="https://douglascirillo.com/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Own Your Roadmap</title>
+<link>https://douglascirillo.com/writing/own-your-roadmap/</link>
+<guid isPermaLink="true">https://douglascirillo.com/writing/own-your-roadmap/</guid>
+<pubDate>Fri, 11 Dec 2026 14:00:00 +0000</pubDate>
+<dc:creator>Douglas Cirillo</dc:creator>
+<description>A customer cut its Salesforce bill from $7M a year to $3M by threatening to build its own CRM. Douglas Cirillo on owning your data and contracts, and renting the rest.</description>
+<content:encoded><![CDATA[<figure><img src="https://douglascirillo.com/assets/writing-own-your-roadmap-hero.jpg" alt="A road forking into several routes across open ground" width="1200" height="800" loading="lazy"></figure>
+<p><a href="https://thein.fo/4jqeEzD" target="_blank" rel="noopener">The Information</a> reported that a customer negotiated its Salesforce bill from $7M a year to $3M after threatening to build its own CRM. Salesforce did not comment. I wrote about that this week. The thread under the post kept coming back to the lock-in. The price had been a black box, and leaving had cost more than staying.</p>
+<p>I've argued the composable side of this for a while now. At Sotheby's that meant Segment as the CDP, Brightspot for content, and Conductor for organic search intelligence. Organic traffic rose 167% with those three integral to the result. Algolia ran on-site search. None of them could stop a switch of the others.</p>
+<p>The license is the small part of what leaving costs. The big costs are your customer history living in the vendor's data model, your identity keys defined by their schema, and years of workflow configured inside their tool. Renewal is when you find out how much of your business you've been renting.</p>
+<p>Your stack also has a second kind of user now. A person working across three systems can open the extra tab, copy the field, check the consent record by hand, and move on. An agent doing that job all day cannot run on workarounds. It needs the records matched across systems, the consent record readable at the moment it acts, and a clear line between what it can send on its own and what it hands to a person for approval. If the only path in is a vendor's screen, or a data model you don't control, the agent works inside that vendor's limits or the work doesn't run. Whoever owns the model decides what your agents can see, how fast they can ask, and what the asking costs. That is the audience I wrote about in <a href="https://douglascirillo.com/writing/machines-talking-to-machines/">Machines Talking to Machines</a>.</p>
+<p>Composable has a price. You own the integrations, so you own the breakage, and you need people who can run it. I draw the line by the cost of getting it wrong. Identity, consent, and the customer record belong in a warehouse you control, paid by use rather than by seat. The warehouse charges for the work, not for the person logging in. The heavy regulated machinery that touches those records is often safer rented from a specialist who does only that. Internal work stays on the core problems. Commoditized functions go to whoever does them best.</p>
+<p>Pick one tool you might replace at renewal and follow a workflow that depends on it. Could the next tool tell which records belong to the same customer and pick up where the old one left off? If the rules live only inside the old tool, an export gets you the records and you still rebuild the workflow. Could I replace this vendor and keep my history? I want that answer before the contract, not at renewal.</p>
+<p>The customer in the Salesforce story did not leave. It threatened to build its own CRM, and the bill went from $7M to $3M. I don't know if the history could have moved. That is the question the discount does not answer.</p>
+<p>Thanks for reading,<br />Doug</p>
+<p><a href="https://douglascirillo.com/writing/own-your-roadmap/">Read on douglascirillo.com</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Machines Talking to Machines</title>
+<link>https://douglascirillo.com/writing/machines-talking-to-machines/</link>
+<guid isPermaLink="true">https://douglascirillo.com/writing/machines-talking-to-machines/</guid>
+<pubDate>Tue, 24 Nov 2026 14:00:00 +0000</pubDate>
+<dc:creator>Douglas Cirillo</dc:creator>
+<description>A machine reads your resume and another machine tuned it. Douglas Cirillo on why volume is noise and a verifiable record is what breaks through.</description>
+<content:encoded><![CDATA[<figure><img src="https://douglascirillo.com/assets/writing-machines-talking-to-machines-hero.jpg" alt="A vintage telephone switchboard with rows of cords and plugs, in black and white" width="1200" height="1058" loading="lazy"></figure>
+<p>The layoff announcements keep coming, and every one of them sends a few thousand more people into the same funnel.</p>
+<p>Somewhere in that funnel, a machine is reading your resume.</p>
+<p>Another machine tuned it.</p>
+<p>Neither one is lying, exactly. Both are optimizing. The screener scans for the words it was told to want. The generator feeds it the words it thinks the screener wants. Volume goes up. Signal stays flat.</p>
+<p>I talked about this <a href="https://douglascirillo.com/speaking/determination/">on a podcast recently</a>, from the last time I was in that funnel myself: we introduced a tech war into hiring, and almost all of it is noise.</p>
+<p>I sit on the other side of the filter now, where the stack of applications lands. So if you are in it, here is what I would tell you.</p>
+<p>The old play is dead. See a posting. Tweak the resume. Submit. Hope. That worked when the competition was the people in your geographic area. Now the competition is the world, and the first reader is software.</p>
+<p>More volume will not save you. The machines already won volume. A thousand tailored applications is still noise when the tailoring is keywords in a trench coat.</p>
+<p>What breaks through is what works in the systems I have built: clean signal, clearly stated, that a human can verify.</p>
+<p>Data first, AI second. It holds for a candidacy the way it holds for a stack: get the record right first, then let the tooling do its part. The machine layer is table stakes now. Let the tools format, match, and file. The decision still gets made by a person, and people decide on proof they can check: work that exists in the world, outcomes with numbers attached, other humans who will say your name in a room you are not in.</p>
+<p>There is no hack for this. No prompt fixes a fuzzy record. If your experience does not distill into one clear sentence, the machine will happily distill it into the wrong one.</p>
+<p>Build the record first. Make it consistent. Make it true in public, where anyone can check it, person or machine. Then let the machines talk to each other all they want.</p>
+<p>Thanks for reading,<br />Doug</p>
+<p><a href="https://douglascirillo.com/writing/machines-talking-to-machines/">Read on douglascirillo.com</a></p>]]></content:encoded>
+</item>
+<item>
+<title>When Every Screen Is Different, What Are You Testing?</title>
+<link>https://douglascirillo.com/writing/when-every-screen-is-different/</link>
+<guid isPermaLink="true">https://douglascirillo.com/writing/when-every-screen-is-different/</guid>
+<pubDate>Wed, 18 Nov 2026 14:00:00 +0000</pubDate>
+<dc:creator>Douglas Cirillo</dc:creator>
+<description>Generative UI makes every interface different, so the variant stops being the unit of testing. Douglas Cirillo on testing objectives and guardrails instead.</description>
+<content:encoded><![CDATA[<figure><img src="https://douglascirillo.com/assets/writing-when-every-screen-is-different-hero.jpg" alt="The Park Hill Flats facade in Sheffield: a grid of windows and balconies, in black and white" width="1200" height="800" loading="lazy"></figure>
+<h2 id="generated-h">What happens to A/B testing when the interface is generated?</h2>
+        <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7524669214134276096/" target="_blank" rel="noopener">Guillermo Rauch<span>(opens in new tab)</span></a> made the point that started this on November 7: software is beginning to build its interface as it goes, shaped to the user and the moment. My reply was that the design system stops being a library of screens and becomes the product itself. You stop shipping pages. You ship the rules that generate them.</p>
+        <p>Sit with that for a second and a practical question shows up. A/B testing needs a stable thing to test. If the interface is generated, where is it?</p>
+<p><a href="https://douglascirillo.com/writing/when-every-screen-is-different/">Read on douglascirillo.com</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Own Your Harness</title>
+<link>https://douglascirillo.com/writing/own-your-harness/</link>
+<guid isPermaLink="true">https://douglascirillo.com/writing/own-your-harness/</guid>
+<pubDate>Sun, 08 Nov 2026 14:00:00 +0000</pubDate>
+<dc:creator>Douglas Cirillo</dc:creator>
+<description>Own your harness, your data, your runtime. Douglas Cirillo on the Monday test: three checks before trusting any agent setup, and why gates beat prompts.</description>
+<content:encoded><![CDATA[<figure><img src="https://douglascirillo.com/assets/writing-own-your-harness-hero.jpg" alt="Interior of an old car with a worn steering wheel, in black and white" width="1200" height="800" loading="lazy"></figure>
+<h2 id="harness-h">What does owning the harness look like?</h2>
+        <p>Guillermo Rauch put it sharply last week: own your harness, your data, your runtime. His version is about local models and open source. Mine is smaller and closer to home. What does owning the harness actually look like when it has to hold a working life, and then a brand?</p>
+        <p>Start with the shopping problem. Everyone I talk to is shopping for a better model. New release drops, benchmarks get posted, group chats light up, and somebody starts a migration plan by Friday. I think most of them are shopping for the wrong thing.</p>
+        <p>Here is my own setup, because it is the simplest version I know. I run a good part of my working life through an AI assistant. What makes it useful is not only the model. It is the harness around the model, and the harness is mine. There is a short document that says how it should behave and what it should never do. There is a memory, kept in files I own, of what matters to me and how I like things done. There are goals it works toward when I am not in the room, with logs I can read afterward. And there are approval gates, enforced in the system rather than requested in a prompt: a short list of things it cannot do without asking me first, no matter how confident it sounds. A prompt is a request. A gate is a control.</p>
+        <p>The model underneath all of that is swappable, and swapping is the point. The rules carry over. The memory carries over. The gates carry over. The performance does not, not automatically: a new model has a different tone, different judgment, different failure modes. So you re-test. That is not a flaw in the approach. That is the approach.</p>
+<p><a href="https://douglascirillo.com/writing/own-your-harness/">Read on douglascirillo.com</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Data First, AI Second</title>
+<link>https://douglascirillo.com/writing/data-first-ai-second/</link>
+<guid isPermaLink="true">https://douglascirillo.com/writing/data-first-ai-second/</guid>
+<pubDate>Sun, 01 Nov 2026 14:00:00 +0000</pubDate>
+<dc:creator>Douglas Cirillo</dc:creator>
+<description>Data first, AI second. Douglas Cirillo on why agents only scale good decisions when the data underneath is governed, structured, and machine-readable.</description>
+<content:encoded><![CDATA[<figure><img src="https://douglascirillo.com/assets/writing-data-first-ai-second-hero.jpg" alt="The Brooklyn Bridge in black and white" width="1200" height="900" loading="lazy"></figure>
+<h2 id="wrong-h">What did I get wrong about agents?</h2>
+        <p>Early in my career, I thought a new tool could fix a messy system. I thought that more than once. With agents, I thought it again.</p>
+        <p>I thought agents were the solve for everything. Put one on top of the stack, it would just know.</p>
+        <p>It doesn&rsquo;t. It can&rsquo;t.</p>
+        <p>Agents are garbage in, garbage out. They just scale it faster, in front of customers.</p>
+        <p>That is the part I got wrong. Agents only scale good decisions when the data underneath is well managed and structured. If it is not, an agent will not save you. It will expose you. Then it will recommend someone else.</p>
+        <p>I learned that the slower way.</p>
+<p><a href="https://douglascirillo.com/writing/data-first-ai-second/">Read on douglascirillo.com</a></p>]]></content:encoded>
+</item>
+<item>
+<title>The Hardest Part of Strategy: Letting Go</title>
+<link>https://douglascirillo.com/writing/the-hardest-part-of-strategy-is-letting-go/</link>
+<guid isPermaLink="true">https://douglascirillo.com/writing/the-hardest-part-of-strategy-is-letting-go/</guid>
+<pubDate>Tue, 23 Sep 2025 14:00:00 +0000</pubDate>
+<dc:creator>Douglas Cirillo</dc:creator>
+<description>Real strategy is not about being right. Douglas Cirillo on letting go, disagreeing and committing, and creating space for teams to move forward.</description>
+<content:encoded><![CDATA[<figure><img src="https://douglascirillo.com/assets/writing-the-hardest-part-of-strategy-is-letting-go-hero.jpg" alt="A hiker with a backpack standing before rocky mountain peaks, in black and white" width="1200" height="775" loading="lazy"></figure>
+<h2 id="hardest-h">What is the hardest part of strategy?</h2>
+        <p>For a long time, I thought the hardest part of strategy was getting it right.</p>
+        <p>Now I know it is letting go.</p>
+        <p>Letting go of ideas you believed in.</p>
+        <p>Letting go of being the one with the answers.</p>
+        <p>Letting go of control, even when you are the one driving the work forward.</p>
+        <p>It took me longer than I care to admit to learn that. And I am still learning.</p>
+<p><a href="https://douglascirillo.com/writing/the-hardest-part-of-strategy-is-letting-go/">Read on douglascirillo.com</a></p>]]></content:encoded>
+</item>
+<item>
+<title>SEO, GEO, and AEO Are Just UX Done Right</title>
+<link>https://douglascirillo.com/writing/seo-is-just-ux-done-right/</link>
+<guid isPermaLink="true">https://douglascirillo.com/writing/seo-is-just-ux-done-right/</guid>
+<pubDate>Tue, 16 Sep 2025 14:00:00 +0000</pubDate>
+<dc:creator>Douglas Cirillo</dc:creator>
+<description>SEO is no longer about hacks. Douglas Cirillo on why SEO, GEO, and AEO are just UX done right: clarity, intent, and trust, proven in practice.</description>
+<content:encoded><![CDATA[<figure><img src="https://douglascirillo.com/assets/writing-seo-is-just-ux-done-right-hero.jpg" alt="Looking up through the steel lattice of a transmission tower, in black and white" width="1200" height="798" loading="lazy"></figure>
+<h2 id="why-h">Why is good SEO just good UX?</h2>
+        <p>Let&rsquo;s get this out of the way: SEO isn&rsquo;t about gaming Google anymore. Hasn&rsquo;t been for years.</p>
+        <p>But people still think of it as a bolt-on practice. A dashboard metric. A set of hacks.</p>
+        <p>The truth is simpler: good SEO is just good UX.</p>
+        <p>If you help users get what they want in the most direct, intuitive, and performant way possible, you&rsquo;ll win in organic search. Full stop.</p>
+        <p>At Sotheby&rsquo;s, I broke it down like this:</p>
+        <p><strong>Product (Design) + Technology (Performance) + Content (Subject Matter) = User Experience (SEO)</strong></p>
+        <p>That&rsquo;s it. That&rsquo;s the formula.</p>
+        <p>Google is not just a search engine. It&rsquo;s the largest consumer insight and discovery platform in the world. People come with intent. They want answers. They want confidence. Your job is to meet them there.</p>
+        <p>That&rsquo;s not marketing. That&rsquo;s product.</p>
+<p><a href="https://douglascirillo.com/writing/seo-is-just-ux-done-right/">Read on douglascirillo.com</a></p>]]></content:encoded>
+</item>
+<item>
+<title>What Customer-Centric Actually Means</title>
+<link>https://douglascirillo.com/writing/what-customer-centric-actually-means/</link>
+<guid isPermaLink="true">https://douglascirillo.com/writing/what-customer-centric-actually-means/</guid>
+<pubDate>Tue, 09 Sep 2025 14:00:00 +0000</pubDate>
+<dc:creator>Douglas Cirillo</dc:creator>
+<description>Customer-centric is not about volume. Douglas Cirillo on what it actually means: clarity, focus, and trust, from Sotheby's, Lindblad Expeditions - National Geographic, and A Place for Mom.</description>
+<content:encoded><![CDATA[<figure><img src="https://douglascirillo.com/assets/writing-what-customer-centric-actually-means-hero.jpg" alt="A market stall piled with cabbages, kohlrabi, and greens, in black and white" width="1200" height="794" loading="lazy"></figure>
+<h2 id="means-h">What does customer-centric not mean?</h2>
+        <p>&ldquo;Customer-centric&rdquo; gets thrown around so often it&rsquo;s lost meaning.</p>
+        <p>It looks good in a mission statement. Sharp in a deck.</p>
+        <p>But zoom in on how most teams actually operate, and it&rsquo;s usually more buzzword than practice.</p>
+        <p>Being customer-centric doesn&rsquo;t mean doing everything customers ask for.</p>
+        <p>It doesn&rsquo;t mean building for everyone.</p>
+        <p>And it definitely doesn&rsquo;t mean chasing the loudest internal stakeholder.</p>
+        <p>That kind of thinking creates bloat. It leads to cluttered products, endless compromises, and teams running in circles.</p>
+        <p>True customer-centricity is narrower, harder, and more disciplined.</p>
+        <p>It means knowing who your <em>real</em> customer is, and making the deliberate choice to prioritize their experience.</p>
+        <p>Even when it&rsquo;s slower. Even when it&rsquo;s harder to measure. Even when it means saying no to other demands.</p>
+<p><a href="https://douglascirillo.com/writing/what-customer-centric-actually-means/">Read on douglascirillo.com</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Marketing vs. Selling</title>
+<link>https://douglascirillo.com/writing/marketing-vs-selling/</link>
+<guid isPermaLink="true">https://douglascirillo.com/writing/marketing-vs-selling/</guid>
+<pubDate>Wed, 03 Sep 2025 14:00:00 +0000</pubDate>
+<dc:creator>Douglas Cirillo</dc:creator>
+<description>Douglas Cirillo on the shift from selling ideas to marketing them: listen first, show value in-market, and let people see themselves in the win.</description>
+<content:encoded><![CDATA[<figure><img src="https://douglascirillo.com/assets/writing-marketing-vs-selling-hero.jpg" alt="A lone tree on a grassy coastline above the sea, hazy hills beyond, in black and white" width="1200" height="706" loading="lazy"></figure>
+<h2 id="selling-h">Why is selling the wrong model?</h2>
+        <p>For most of my career, I thought product leadership was about selling.</p>
+        <p>Get the roadmap approved. Win the meeting. Make the case so well that no one could say no.</p>
+        <p>And sometimes, that worked.</p>
+        <p>But most of the time, it didn&rsquo;t feel right.</p>
+        <p>It felt like I was forcing something onto people who didn&rsquo;t feel part of the solution.</p>
+        <p>It took time, and some hard lessons, to realize that great product leadership isn&rsquo;t about selling.</p>
+        <p>It&rsquo;s about marketing.</p>
+        <p>Not in the flashy, campaign sense.</p>
+        <p>But in the truest form of the word: helping people see the value for themselves.</p>
+        <p>Helping them understand how your work maps to what they care about. How it solves a problem in their world. How it moves the business forward in ways that matter to them.</p>
+        <p>That shift, from selling to marketing, changed how I lead.</p>
+<p><a href="https://douglascirillo.com/writing/marketing-vs-selling/">Read on douglascirillo.com</a></p>]]></content:encoded>
+</item>
+<item>
+<title>The Long Road Back (to Myself)</title>
+<link>https://douglascirillo.com/writing/the-long-road-back/</link>
+<guid isPermaLink="true">https://douglascirillo.com/writing/the-long-road-back/</guid>
+<pubDate>Tue, 26 Aug 2025 14:00:00 +0000</pubDate>
+<dc:creator>Douglas Cirillo</dc:creator>
+<description>A personal essay by Douglas Cirillo: the mistakes of his 20s, the friends who let him back in, and why owning the full story beats being perfect.</description>
+<content:encoded><![CDATA[<figure><img src="https://douglascirillo.com/assets/writing-the-long-road-back-hero.jpg" alt="A winding mountain road climbing through switchbacks toward snowy peaks, in black and white" width="1200" height="799" loading="lazy"></figure>
+<h2 id="paper-h">What did a good life on paper hide?</h2>
+        <p>In my mid-to-late 20s, I had what looked like a good life.</p>
+        <p>A tight group of friends. A girlfriend in the mix. A growing career.</p>
+        <p>We worked hard, played hard, made memories.</p>
+        <p>From the outside, it probably looked ideal.</p>
+        <p>But I was messing a lot of it up.</p>
+        <p>Not loudly. Not all at once.</p>
+        <p>But over time, through bad decisions, selfish impulses, and failing to take stock of the impact I had on people around me.</p>
+<p><a href="https://douglascirillo.com/writing/the-long-road-back/">Read on douglascirillo.com</a></p>]]></content:encoded>
+</item>
+<item>
+<title>What a CDP Actually Is (and Isn't)</title>
+<link>https://douglascirillo.com/writing/what-a-customer-data-platform-actually-is/</link>
+<guid isPermaLink="true">https://douglascirillo.com/writing/what-a-customer-data-platform-actually-is/</guid>
+<pubDate>Tue, 19 Aug 2025 14:00:00 +0000</pubDate>
+<dc:creator>Douglas Cirillo</dc:creator>
+<description>Douglas Cirillo's definition of a customer data platform: the system that creates and activates real-time customer profiles across channels, and what it is not.</description>
+<content:encoded><![CDATA[<figure><img src="https://douglascirillo.com/assets/writing-cdp-hero.jpg" alt="A dirt road through open heathland, lined with pine trees, in black and white" width="1200" height="800" loading="lazy"></figure>
+<h2 id="what-h">What is a CDP?</h2>
+        <p>Let&rsquo;s get something straight up front:</p>
+        <p>A Customer Data Platform (CDP) is not a CRM. It&rsquo;s not a DXP. It&rsquo;s not a fancy dashboard or a synonym for your warehouse. It&rsquo;s not a silver bullet.</p>
+        <p>It&rsquo;s a system for creating a shared, real-time view of the customer that other systems, and teams, can act on. Period.</p>
+        <p>And right now, it&rsquo;s also one of the most misunderstood terms in digital. CDPs have been rebranded, redefined, and co-opted by nearly every martech vendor on the market. Everyone has their own definition. Most are vague. Some are flat-out misleading.</p>
+        <p>A CDP isn&rsquo;t a magic box. And anyone who says otherwise probably hasn&rsquo;t been the one responsible for making the thing work.</p>
+        <p>What I&rsquo;ve learned, through implementation, failure, and iteration, is that a CDP is only as valuable as the clarity of its role in your ecosystem. That role has to be intentionally designed around your data maturity, your operational structure, and the actual business outcomes you need to support.</p>
+        <p>My definition: <strong>the system that creates and activates real-time customer profiles across channels.</strong></p>
+        <p>When done right, a CDP is the connective tissue between systems of insight (analytics, warehouse, BI tools) and systems of engagement (CMS, CRM, ad platforms, email, OTT, apps).</p>
+<p><a href="https://douglascirillo.com/writing/what-a-customer-data-platform-actually-is/">Read on douglascirillo.com</a></p>]]></content:encoded>
+</item>
+<item>
+<title>The AC Ledger</title>
+<link>https://douglascirillo.com/writing/the-ac-ledger/</link>
+<guid isPermaLink="true">https://douglascirillo.com/writing/the-ac-ledger/</guid>
+<pubDate>Tue, 12 Aug 2025 14:00:00 +0000</pubDate>
+<dc:creator>Douglas Cirillo</dc:creator>
+<description>One wild St. Patrick's Day, a last-minute run to Atlantic City, and what a notebook full of nonsense taught Douglas Cirillo about connection at work.</description>
+<content:encoded><![CDATA[<figure><img src="https://douglascirillo.com/assets/writing-the-ac-ledger-hero.jpg" alt="A black deck of playing cards on dark fabric, the ace of spades on top, in black and white" width="1200" height="800" loading="lazy"></figure>
+<h2 id="parade-h">How did a parade turn into Atlantic City?</h2>
+        <p>There&rsquo;s one St. Patrick&rsquo;s Day I still think about more than I probably should.</p>
+        <p>It wasn&rsquo;t planned. It wasn&rsquo;t smart.</p>
+        <p>But it&rsquo;s one of the best memories I have, and it all started at work.</p>
+        <p>Two of my close friends and colleagues, let&rsquo;s call them &ldquo;Dan&rdquo; and &ldquo;Chris&rdquo;, decided we&rsquo;d kick off the Morristown, NJ parade with &ldquo;kegs and eggs&rdquo; at a local bar.</p>
+        <p>The day got loud fast. Guinness. Jameson. Floats. Chaos.</p>
+        <p>Somewhere along the way, a fraternity brother texted about a party at his condo overlooking the street. We went. Dan bailed early. Chris and I stuck around, then grabbed lunch and crashed at my place in Chatham to recover.</p>
+        <p>And then came the text.</p>
+        <p>&ldquo;You home?&rdquo;</p>
+        <p>Yeah.</p>
+        <p>&ldquo;Be there in 5. Get your shit together. We&rsquo;re going to AC.&rdquo;</p>
+        <p>No plan. No hotel. Just three friends in a car heading to Atlantic City, running on impulse and momentum.</p>
+        <p>On the ride down, Chris, half-buzzed, fully philosophical, started riffing.</p>
+        <p>Random thoughts. Rants. Ridiculous one-liners. Dan handed me a notebook, The Ledger, and told me to write everything down.</p>
+        <p>I wish I still had it.</p>
+        <p>It was absurd and brilliant in equal measure.</p>
+        <p>We pulled into the Tropicana, hit the tables, drank too much, danced at the club (Chris may or may not have gotten kicked out for dancing on a table, at a woman&rsquo;s request), and then passed out in the car just before sunrise.</p>
+        <p>The next morning, we saw a strip club advertising a &ldquo;FREE BUFFET.&rdquo;</p>
+        <p>We were curious, sure, but not <em>that</em> curious.</p>
+        <p>We turned around and went to Dunkin&rsquo;.</p>
+        <p>Still one of the best decisions I&rsquo;ve ever made.</p>
+<p><a href="https://douglascirillo.com/writing/the-ac-ledger/">Read on douglascirillo.com</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Composable Is a Culture, Not Just a Stack</title>
+<link>https://douglascirillo.com/writing/composable-is-a-culture-not-just-a-stack/</link>
+<guid isPermaLink="true">https://douglascirillo.com/writing/composable-is-a-culture-not-just-a-stack/</guid>
+<pubDate>Tue, 05 Aug 2025 14:00:00 +0000</pubDate>
+<dc:creator>Douglas Cirillo</dc:creator>
+<description>Composable is a mindset before it is a stack. Douglas Cirillo on the failed rollout at MSG, the different tack at Sotheby's, and earning adoption.</description>
+<content:encoded><![CDATA[<figure><img src="https://douglascirillo.com/assets/writing-composable-is-a-culture-not-just-a-stack-hero.jpg" alt="A pile of light grey interlocking building bricks" width="1200" height="900" loading="lazy"></figure>
+<h2 id="cultural-h">Why is composable cultural, not just technical?</h2>
+        <p>&ldquo;Composable architecture&rdquo; sounds smart. Sounds progressive. Looks great on a slide.</p>
+        <p>But too often, the conversation stops at the tech.</p>
+        <p>We talk MACH. We diagram microservices. We show off flexibility and speed.</p>
+        <p>And then we try to implement it like it&rsquo;s just another upgrade.</p>
+        <p>That&rsquo;s where it falls apart.</p>
+        <p>Composable isn&rsquo;t just about infrastructure. It&rsquo;s a mindset shift.</p>
+        <p>It demands more alignment, not less. More collaboration. More empathy.</p>
+        <p>You can&rsquo;t brute-force your way into adoption. You have to earn it.</p>
+        <p>I learned this the hard way at <a href="https://douglascirillo.com/case-studies/madison-square-garden/">MSG</a>.</p>
+        <p>We were replacing a monolithic Adobe stack with a modular, MACH-aligned architecture. It was the right move: cloud-native, API-first, headless. All the buzzwords, all the checkboxes.</p>
+        <p>But the rollout failed.</p>
+        <p>Not because the strategy was wrong. Because the approach was.</p>
+        <p>We treated it like an IT initiative. Told people what was changing. Didn&rsquo;t bring them in. Didn&rsquo;t start with shared goals or early adopters.</p>
+        <p>And without belief, there was no momentum.</p>
+<p><a href="https://douglascirillo.com/writing/composable-is-a-culture-not-just-a-stack/">Read on douglascirillo.com</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Build It With Them, Not For Them</title>
+<link>https://douglascirillo.com/writing/build-it-with-them-not-for-them/</link>
+<guid isPermaLink="true">https://douglascirillo.com/writing/build-it-with-them-not-for-them/</guid>
+<pubDate>Tue, 29 Jul 2025 14:00:00 +0000</pubDate>
+<dc:creator>Douglas Cirillo</dc:creator>
+<description>Douglas Cirillo on co-creation: a locked strategy still stalls when people do not see themselves in it. Build with them, earn belief, and the change sticks.</description>
+<content:encoded><![CDATA[<figure><img src="https://douglascirillo.com/assets/writing-build-it-with-them-not-for-them-hero.jpg" alt="Two vintage open-ended wrenches on a black background, in black and white" width="1200" height="815" loading="lazy"></figure>
+<h2 id="stall-h">Why does a locked strategy still stall?</h2>
+        <p>There&rsquo;s a moment in every transformation project when the strategy is tight, the roadmap is locked, and the business case looks solid.</p>
+        <p>And yet, nothing moves.</p>
+        <p>Not because the vision is flawed. Not because the tech is wrong. But because the people who have to make it real don&rsquo;t feel connected to it.</p>
+        <p>They don&rsquo;t believe in it yet.</p>
+        <p>Or worse, they don&rsquo;t see themselves in it at all.</p>
+<p><a href="https://douglascirillo.com/writing/build-it-with-them-not-for-them/">Read on douglascirillo.com</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Remote Work Is Isolating</title>
+<link>https://douglascirillo.com/writing/remote-work-is-isolating/</link>
+<guid isPermaLink="true">https://douglascirillo.com/writing/remote-work-is-isolating/</guid>
+<pubDate>Tue, 22 Jul 2025 14:00:00 +0000</pubDate>
+<dc:creator>Douglas Cirillo</dc:creator>
+<description>A personal essay by Douglas Cirillo: remote work's flexibility is real, and so is the isolation. On boundaries, buffers, and needing people in the room.</description>
+<content:encoded><![CDATA[<figure><img src="https://douglascirillo.com/assets/writing-remote-work-is-isolating-hero.jpg" alt="A lone figure with an umbrella walking across a snow-covered steel bridge at night, in black and white" width="1200" height="802" loading="lazy"></figure>
+<h2 id="cost-h">What does flexibility cost?</h2>
+        <p>Remote work has its perks. No commute. Fewer distractions. A wider hiring net. And let&rsquo;s be honest, a little more freedom from the politics and performance theater of the office.</p>
+        <p>But flexibility isn&rsquo;t free.</p>
+        <p>It comes with tradeoffs, ones we don&rsquo;t always admit until they start creeping in. The erosion of structure. The slow bleed of energy. The constant tether between work and home. And the isolation.</p>
+        <p>Even the label says it: <em>remote.</em></p>
+<p><a href="https://douglascirillo.com/writing/remote-work-is-isolating/">Read on douglascirillo.com</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Prioritization Is About Saying No</title>
+<link>https://douglascirillo.com/writing/prioritization-is-about-saying-no/</link>
+<guid isPermaLink="true">https://douglascirillo.com/writing/prioritization-is-about-saying-no/</guid>
+<pubDate>Tue, 08 Jul 2025 14:00:00 +0000</pubDate>
+<dc:creator>Douglas Cirillo</dc:creator>
+<description>Douglas Cirillo on product leadership: saying no early, with clarity and empathy, is what protects a roadmap. Yes to everything turns strategy into hope.</description>
+<content:encoded><![CDATA[<figure><img src="https://douglascirillo.com/assets/writing-prioritization-is-about-saying-no-hero.jpg" alt="A stop sign against a pale, grainy sky, in black and white" width="1080" height="1080" loading="lazy"></figure>
+<h2 id="failure-h">Why did saying no feel like failure?</h2>
+        <p>Early in my career, saying no felt like failure.</p>
+        <p>I wanted to be the person who said yes. The one who moved fast, earned trust, and got things done. I thought that&rsquo;s what made me effective.</p>
+        <p>But I&rsquo;ve learned that speed without focus creates waste. And that the job of product leadership isn&rsquo;t just about keeping things moving. It&rsquo;s about making sure what moves actually matters.</p>
+        <p>That starts with knowing when to say no, and how to say it well.</p>
+<p><a href="https://douglascirillo.com/writing/prioritization-is-about-saying-no/">Read on douglascirillo.com</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Alignment Isn't a Meeting. It's a System.</title>
+<link>https://douglascirillo.com/writing/alignment-isnt-a-meeting-its-a-system/</link>
+<guid isPermaLink="true">https://douglascirillo.com/writing/alignment-isnt-a-meeting-its-a-system/</guid>
+<pubDate>Tue, 03 Jun 2025 14:00:00 +0000</pubDate>
+<dc:creator>Douglas Cirillo</dc:creator>
+<description>Douglas Cirillo's first Middle Seat essay: alignment is not buy-in, and it is not a meeting. It is a system, built through proof, shared metrics, and momentum.</description>
+<content:encoded><![CDATA[<figure><img src="https://douglascirillo.com/assets/writing-alignment-isnt-a-meeting-its-a-system-hero.jpg" alt="A herringbone brick pattern, in black and white" width="1200" height="803" loading="lazy"></figure>
+<h2 id="durable-h">What does durable alignment look like?</h2>
+        <p>I used to think alignment was about buy-in.</p>
+        <p>If you got the right people in the room, presented a compelling roadmap, and walked out with nodding heads, you were good to go.</p>
+        <p>But I&rsquo;ve lived through enough high-stakes rollouts to know better.</p>
+        <p><strong>Alignment isn&rsquo;t agreement. It&rsquo;s durability.</strong></p>
+        <p>It&rsquo;s not a moment. It&rsquo;s a system.</p>
+        <p>And most teams don&rsquo;t build one.</p>
+        <p>At <a href="https://douglascirillo.com/case-studies/sothebys/">Sotheby&rsquo;s</a>, I walked into a 300-year-old brand with a clear mandate from the board and CEO:</p>
+        <p>Rebuild the business into a modern digital marketplace.</p>
+        <p>The vision was bold. The support was real.</p>
+        <p>But everything underneath was fragmented: tools, goals, even language.</p>
+        <p>Editorial had one set of KPIs.</p>
+        <p>Marketing had another.</p>
+        <p>Product was somewhere else entirely.</p>
+        <p>There was no shared view of the customer journey.</p>
+        <p>And worse, no trust between teams.</p>
+        <p>That&rsquo;s when I learned:</p>
+        <p><strong>Good alignment doesn&rsquo;t start with consensus. It starts with proof.</strong></p>
+<p><a href="https://douglascirillo.com/writing/alignment-isnt-a-meeting-its-a-system/">Read on douglascirillo.com</a></p>]]></content:encoded>
+</item>
+</channel>
+</rss>
