@@ -62,3 +62,4 @@ Every article and case study on the site opens with an AI-generated key points b
 - [Full text of the record pages](https://douglascirillo.com/llms-full.txt): the six case studies, the four practice pages, and the record section of the home page, in one file, generated from the pages themselves.
 - [Sitemap](https://douglascirillo.com/sitemap.xml)
 - [Site map](https://douglascirillo.com/sitemap/): every page on the site in one list, grouped the way the site is organized, generated from the sitemap file.
+- [RSS feed](https://douglascirillo.com/feed.xml): every essay in full text, newest first, generated from the essay pages themselves.
