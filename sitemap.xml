@@ -92,7 +92,13 @@
   </url>
   <url>
     <loc>https://douglascirillo.com/colophon/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://douglascirillo.com/privacy/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -290,7 +296,7 @@
   </url>
   <url>
     <loc>https://douglascirillo.com/sitemap/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
