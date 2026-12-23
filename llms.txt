@@ -33,6 +33,7 @@
 - Writing: Observations from the Middle Seat on Substack; From the Middle Seat, his LinkedIn newsletter; site editions of all 17 essays at https://douglascirillo.com/writing/ (each essay from Observations from the Middle Seat has a redrafted site edition there; Substack remains the discussion copy)
 - [How this site runs](https://douglascirillo.com/colophon/): hand-written HTML, no framework, no CMS, every change a git commit, AI assistance under one rule: nothing publishes without his approval. Gates, not prompts.
 - [Your data on this site](https://douglascirillo.com/data/): what the site captures when you visit, who processes it, how long it is kept, and how to ask what is held or have it deleted.
+- [Privacy policy](https://douglascirillo.com/privacy/): the short version in plain terms: what the site collects, the one analytics tool it uses, what the Ask bar does with a question, and how to ask for removal.
 
 ## Ask, assemble, assess
 
