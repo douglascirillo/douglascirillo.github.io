@@ -18,6 +18,19 @@
  * Exhibit Step Completed, Exhibit Completed, Exhibit Shared),
  * exhibit_id = evidence-composer, counts and enums only. The
  * question text is never a property and is never sent anywhere.
+ *
+ * Outcome classes on Exhibit Completed: "answered" (a composition
+ * was served), "adjacent" (the question asks for a person
+ * attribute the record cannot answer, or its only matches were
+ * weak-adjacent; the refusal state is shown with the nearest
+ * claims), and "refused" (no signal at all; the refusal state is
+ * shown with door claims). A question-intent gate routes
+ * person-attribute questions (salary, earnings, age, departure,
+ * weakness, availability, contact details, job-search status,
+ * P&L ownership) to the refusal state regardless of token
+ * overlap, and name/pronoun tokens never carry a match over the
+ * serve threshold on their own. (Phase 1 defect fix, Dec 28,
+ * 2026.)
  */
 (function () {
   "use strict";
@@ -106,6 +119,66 @@
     "team": 1, "built": 1, "build": 1
   };
 
+  // Name and pronoun tokens. They may rank a match, but they are
+  // never evidence that the record answers the question: a
+  // question about Douglas is not answered by every claim that
+  // names him. (Before this rule, "What is Douglas Cirillo's
+  // current salary?" composed six tangential claims on the
+  // strength of the name tokens alone.)
+  var PERSON = {
+    "douglas": 1, "cirillo": 1, "douglas's": 1, "cirillo's": 1,
+    "doug": 1, "you": 1, "your": 1, "yours": 1, "yourself": 1,
+    "he": 1, "his": 1, "him": 1, "himself": 1
+  };
+
+  // Question-intent gate: person attributes the published record
+  // does not carry and cannot be composed into an answer. A
+  // question whose intent is one of these goes to the refusal
+  // state (with adjacent claims and suggested questions, so it
+  // is never a dead end) no matter how its tokens overlap the
+  // record. Patterns run on the lowercased question.
+  var ATTR_PATTERNS = [
+    // Salary, earnings, compensation.
+    /\bsalary\b/, /\bsalaries\b/, /\bearn(s|ed|ing|ings)?\b/,
+    /\bcompensation\b/, /\bpaycheck\b/, /\bwages?\b/,
+    /\bhow much\b[^?]*\b(make|makes|made|paid)\b/,
+    // Age and birth.
+    /\bhow old\b/, /\byears old\b/, /\bborn\b/, /\bbirthday\b/,
+    /\bage of\b/,
+    // Departure: why/when he left, resignation, firing.
+    /\bwhy\b[^?]*\b(left|leave|leaving|departed|quit|resigned)\b/,
+    /\bwhen\b[^?]*\b(left|leave|quit|resigned)\b/,
+    /\bdeparture\b/, /\bresign(s|ed|ation)?\b/, /\bquit\b/,
+    /\bfired\b/, /\bfiring\b/, /\bterminated\b/, /\blaid off\b/,
+    /\blayoffs?\b/,
+    // Weakness.
+    /\bweakness(es)?\b/, /\bbiggest flaw\b/, /\bbad at\b/,
+    // Availability and job-search status.
+    /\bavailab(le|ility)\b/, /\bopen to work\b/,
+    /\blooking for (a |the )?(job|work|role|position)\b/,
+    /\bjob (search|hunt|hunting)\b/, /\bon the job market\b/,
+    /\binterviewing\b/,
+    /\bseeking (a |the )?(new )?(job|role|position)\b/,
+    // Contact details.
+    /\bemail address\b/, /\bphone number\b/,
+    /\bcontact (info|details|information)\b/,
+    /\bhow (can|do) i (contact|reach|email|call)\b/,
+    // P&L ownership: the record carries no ownership claim (the
+    // registry's only P&L text is the constraint that the
+    // Gangverk role is never described as P&L ownership), so any
+    // P&L question is unanswerable as posed and goes to the
+    // refusal state with the Sotheby's claims adjacent.
+    /\bp\s?&\s?l\b/, /\bprofit and loss\b/
+  ];
+
+  function detectPersonAttribute(question) {
+    var q = String(question).toLowerCase();
+    for (var i = 0; i < ATTR_PATTERNS.length; i++) {
+      if (ATTR_PATTERNS[i].test(q)) return true;
+    }
+    return false;
+  }
+
   function select(claims, question) {
     var qLower = question.toLowerCase();
     var qTokens = tokens(question);
@@ -123,7 +196,9 @@
       for (var k = 0; k < qTokens.length; k++) {
         if (haySet[qTokens[k]]) {
           score++;
-          if (!WEAK[qTokens[k]]) distinctive++;
+          if (!WEAK[qTokens[k]] && !PERSON[qTokens[k]]) {
+            distinctive++;
+          }
         }
       }
       // A named entity is itself evidence of relevance.
@@ -254,7 +329,13 @@
     "What did he build at Gangverk?"
   ];
 
-  function adjacentClaims(question) {
+  // Adjacent claims for the refusal state, with the kind of
+  // signal that produced them: "entity" (the question names an
+  // entity whose claims these are), "overlap" (token near
+  // misses, below the serve threshold), or "doors" (no signal
+  // at all). The kind decides the outcome class: entity and
+  // overlap are "adjacent"; doors are "refused".
+  function adjacentInfo(question) {
     var claims = registry.claims;
     var entity = question ? detectEntity(question.toLowerCase())
                           : null;
@@ -263,7 +344,7 @@
       for (i = 0; i < claims.length && outList.length < 3; i++) {
         if (entityOf(claims[i]) === entity) outList.push(claims[i]);
       }
-      if (outList.length) return outList;
+      if (outList.length) return { claims: outList, kind: "entity" };
     }
     if (question) {
       var qTokens = tokens(question);
@@ -286,7 +367,7 @@
       outList = scored.slice(0, 3).map(function (s) {
         return s.claim;
       });
-      if (outList.length) return outList;
+      if (outList.length) return { claims: outList, kind: "overlap" };
     }
     // No signal at all: open three doors into the record.
     var doors = ["sothebys", "lindblad", "msg"];
@@ -298,7 +379,11 @@
         }
       }
     }
-    return outList;
+    return { claims: outList, kind: "doors" };
+  }
+
+  function adjacentClaims(question) {
+    return adjacentInfo(question).claims;
   }
 
   function suggestedQuestions(question) {
@@ -321,8 +406,8 @@
     return ok;
   }
 
-  function refusalHtml(question) {
-    var adjacent = adjacentClaims(question || "");
+  function refusalHtml(question, adjacent) {
+    if (!adjacent) adjacent = adjacentClaims(question || "");
     var questions = suggestedQuestions(question || "");
     var html = '<p class="ec-refusal">' + esc(REFUSAL) + "</p>";
     if (adjacent.length) {
@@ -353,10 +438,51 @@
     for (var i = 0; i < btns.length; i++) {
       btns[i].addEventListener("click", function () {
         document.getElementById("ec-q").value = this.textContent;
-        render(select(registry.claims, this.textContent),
-               this.textContent);
+        answer(this.textContent);
       });
     }
+  }
+
+  // The refusal state, with its outcome class. "adjacent": the
+  // record covers nearby ground and the nearest claims are the
+  // substance of the answer (claims_shown counts them).
+  // "refused": no signal at all (claims_shown 0, as before).
+  function renderRefusal(question, outcome, info) {
+    if (!started) {
+      started = true;
+      track("Exhibit Started");
+    }
+    if (!info) info = adjacentInfo(question || "");
+    out.innerHTML = refusalHtml(question || "", info.claims);
+    shareMount.innerHTML = "";
+    wireSuggestions();
+    if (!completed) {
+      completed = true;
+      track("Exhibit Completed", {
+        claims_shown: outcome === "adjacent" ? info.claims.length : 0,
+        outcome: outcome
+      });
+    }
+  }
+
+  // One question in, one of the three outcome classes out. The
+  // intent gate runs before matching: a person-attribute
+  // question is refused-with-adjacent no matter how its tokens
+  // overlap the record.
+  function answer(question) {
+    if (detectPersonAttribute(question)) {
+      renderRefusal(question, "adjacent");
+      return;
+    }
+    var selected = select(registry.claims, question);
+    if (selected.length) {
+      render(selected, question);
+      return;
+    }
+    var info = adjacentInfo(question);
+    renderRefusal(question,
+                  info.kind === "doors" ? "refused" : "adjacent",
+                  info);
   }
 
   function render(selected, question) {
@@ -365,14 +491,7 @@
       track("Exhibit Started");
     }
     if (!selected.length) {
-      out.innerHTML = refusalHtml(question);
-      shareMount.innerHTML = "";
-      wireSuggestions();
-      if (!completed) {
-        completed = true;
-        track("Exhibit Completed",
-              { claims_shown: 0, outcome: "refused" });
-      }
+      renderRefusal(question, "refused");
       return;
     }
     var ids = selected.map(function (c) { return c.id; });
@@ -442,14 +561,13 @@
       ev.preventDefault();
       var q = document.getElementById("ec-q").value.trim();
       if (!q) return;
-      render(select(registry.claims, q), q);
+      answer(q);
     });
     var chips = document.querySelectorAll(".ec-chip");
     for (var i = 0; i < chips.length; i++) {
       chips[i].addEventListener("click", function () {
         document.getElementById("ec-q").value = this.textContent;
-        render(select(registry.claims, this.textContent),
-               this.textContent);
+        answer(this.textContent);
       });
     }
   }
