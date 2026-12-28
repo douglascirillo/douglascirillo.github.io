@@ -58,7 +58,8 @@
    "status": "sourced",
    "permalink": "https://douglascirillo.com/record/claims/lindblad-bookings/",
    "cite_as": "Douglas Cirillo, \"Within eight months of the replatform at Lindblad Expeditions - National Geographic, bookings rose 30%.\" Source: https://douglascirillo.com/case-studies/lindblad-expeditions/#results-h (claim lindblad-bookings, version 1, status sourced).",
-   "served_over_mcp": true
+   "served_over_mcp": true,
+   "headline": true
   },
   {
    "id": "lindblad-funnel",
@@ -212,7 +213,8 @@
    "status": "sourced",
    "permalink": "https://douglascirillo.com/record/claims/apfm-share/",
    "cite_as": "Douglas Cirillo, \"SEO market share at A Place for Mom rose from 26% to 68%.\" Source: https://douglascirillo.com/case-studies/a-place-for-mom/#results-h (claim apfm-share, version 1, status sourced).",
-   "served_over_mcp": true
+   "served_over_mcp": true,
+   "headline": true
   },
   {
    "id": "apfm-diagnosis",
@@ -282,7 +284,8 @@
    "status": "sourced",
    "permalink": "https://douglascirillo.com/record/claims/msg-ticket-sales/",
    "cite_as": "Douglas Cirillo, \"Digital ticket sales for the Rockettes and Radio City Music Hall grew 400% at Madison Square Garden.\" Source: https://douglascirillo.com/case-studies/madison-square-garden/#results-h (claim msg-ticket-sales, version 1, status sourced).",
-   "served_over_mcp": true
+   "served_over_mcp": true,
+   "headline": true
   },
   {
    "id": "msg-emmy",
@@ -310,7 +313,8 @@
    "status": "sourced",
    "permalink": "https://douglascirillo.com/record/claims/gangverk-growth/",
    "cite_as": "Douglas Cirillo, \"At Gangverk, Douglas Cirillo grew the firm's client brands from 1 to more than 60.\" Source: https://douglascirillo.com/case-studies/gangverk/#commercial-h (claim gangverk-growth, version 1, status sourced).",
-   "served_over_mcp": true
+   "served_over_mcp": true,
+   "headline": true
   },
   {
    "id": "gangverk-commercial",
@@ -1655,6 +1659,7 @@
    "permalink": "https://douglascirillo.com/record/claims/sothebys-revenue/",
    "cite_as": "Douglas Cirillo, \"At Sotheby's, digital revenue grew from $800M to $8B+ during Douglas Cirillo's tenure leading the digital product and growth stack.\" Source: https://douglascirillo.com/case-studies/sothebys/#results-h (claim sothebys-revenue, version 1, status sourced).",
    "served_over_mcp": true,
+   "headline": true,
    "definition": "Sales transacted through the digital channels (definition confirmed by Douglas, Dec 28, 2026).",
    "history": [
     {
