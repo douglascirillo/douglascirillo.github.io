@@ -31,6 +31,18 @@
  * overlap, and name/pronoun tokens never carry a match over the
  * serve threshold on their own. (Phase 1 defect fix, Dec 28,
  * 2026.)
+ *
+ * Headline claims (audit item D-G, Dec 28, 2026): the registry
+ * flags one claim per entity as its headline — the entity's
+ * lead result. On a broad results-type question about an
+ * entity (a results frame: "results", "performance",
+ * "outcomes", "what happened", "achieve..."), the entity's
+ * headline claim leads the composition. The boost is narrow:
+ * if the question carries a specific signal of its own — a
+ * content token that hits a sibling claim of the same entity
+ * but not the headline claim — the specific claim keeps the
+ * lead. No claim is added or removed by this rule; it only
+ * reorders what the matcher already served.
  */
 (function () {
   "use strict";
@@ -179,6 +191,35 @@
     return false;
   }
 
+  // Results frames and their words. A question carrying one of
+  // these frames, about a named entity, with no specific signal
+  // of its own, is a broad results question: the entity's
+  // headline claim leads (see the header comment).
+  var RESULTS_FRAME = [/\bresults?\b/, /\bperformance\b/,
+    /\boutcomes?\b/, /\bwhat happened\b/, /\bachiev\w*\b/];
+  var RESULTS_WORDS = {
+    "result": 1, "results": 1, "performance": 1, "outcome": 1,
+    "outcomes": 1, "happened": 1, "achieve": 1, "achieved": 1,
+    "achievement": 1, "achievements": 1
+  };
+
+  function haySetOf(c) {
+    var hay = tokens(c.text + " " + c.id.replace(/-/g, " ") +
+                     " " + (c.qualifiers || ""));
+    var set = {};
+    for (var i = 0; i < hay.length; i++) set[hay[i]] = 1;
+    return set;
+  }
+
+  function headlineFor(claims, entity) {
+    for (var i = 0; i < claims.length; i++) {
+      if (claims[i].headline && entityOf(claims[i]) === entity) {
+        return claims[i];
+      }
+    }
+    return null;
+  }
+
   function select(claims, question) {
     var qLower = question.toLowerCase();
     var qTokens = tokens(question);
@@ -211,6 +252,40 @@
     scored.sort(function (a, b) {
       return (b.score - a.score) || (a.idx - b.idx);
     });
+    // Headline lead for broad results questions (see above).
+    if (entity) {
+      var framed = false;
+      for (var r = 0; r < RESULTS_FRAME.length; r++) {
+        if (RESULTS_FRAME[r].test(qLower)) { framed = true; break; }
+      }
+      if (framed) {
+        var head = headlineFor(claims, entity);
+        if (head) {
+          var headSet = haySetOf(head);
+          var specific = false;
+          for (var t = 0; t < qTokens.length && !specific; t++) {
+            var tok = qTokens[t];
+            if (PERSON[tok] || RESULTS_WORDS[tok]) continue;
+            if (headSet[tok]) continue;
+            for (var s = 0; s < claims.length; s++) {
+              var sib = claims[s];
+              if (sib === head || entityOf(sib) !== entity) {
+                continue;
+              }
+              if (haySetOf(sib)[tok]) { specific = true; break; }
+            }
+          }
+          if (!specific) {
+            for (var h = 0; h < scored.length; h++) {
+              if (scored[h].claim === head) {
+                scored.unshift(scored.splice(h, 1)[0]);
+                break;
+              }
+            }
+          }
+        }
+      }
+    }
     return scored.slice(0, MAX_CLAIMS).map(function (s) {
       return s.claim;
     });
