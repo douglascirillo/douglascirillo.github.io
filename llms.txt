@@ -55,11 +55,15 @@ Every article and case study on the site opens with an AI-generated key points b
 ## Record pages
 
 - [The record](https://douglascirillo.com/record/): the full record in one place, employer by employer, with the settled figures and the case studies behind them.
+- [Every claim, addressable](https://douglascirillo.com/record/claims/): each published claim at its own address, with its wording, scope, and source.
+- [Corrections log](https://douglascirillo.com/record/corrections/): every change to a published claim, recorded with its date and reason.
+- [Evidence Composer](https://douglascirillo.com/evidence-composer/): a Lab exhibit that answers questions by selecting claims from the registry and showing which claims made the cut.
 - [Organic search decline](https://douglascirillo.com/record/organic-search-decline/): the record page for an organic search decline, built on the A Place for Mom case: equal parts content problem and architecture problem, organic share from 26% to 68%.
 
 ## Machine-readable record
 
 - [record.json](https://douglascirillo.com/record.json): the structured evidence registry behind this site. Every claim carries its source page, context, attribution, and approval status.
+- [registry.json](https://douglascirillo.com/record/registry.json): the public claim registry, generated from the same source as record.json: every public claim with its wording, scope, source, source type, version, and a cite-as string.
 - [Full text of the record pages](https://douglascirillo.com/llms-full.txt): the six case studies, the four practice pages, and the record section of the home page, in one file, generated from the pages themselves.
 - [Sitemap](https://douglascirillo.com/sitemap.xml)
 - [Site map](https://douglascirillo.com/sitemap/): every page on the site in one list, grouped the way the site is organized, generated from the sitemap file.
