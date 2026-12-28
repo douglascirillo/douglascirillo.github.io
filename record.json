@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-11-30",
+ "generated": "2026-12-28",
  "owner": "Douglas Cirillo",
  "purpose": "Evidence registry for douglascirillo.com. The only grounding source for dynamic features. Every factual statement in any assembled or generated output must resolve to a record with status approved (or restricted, within its constraint). Numbers are inserted from this file by reference and are never model-written.",
  "records": [
