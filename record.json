@@ -148,39 +148,6 @@
    "verified": "2026-11-14"
   },
   {
-   "id": "sothebys-twilio-email-spend",
-   "claim": "Sotheby's email registrants accounted for over $1 billion in annual spending.",
-   "class": "fact",
-   "source": "https://customers.twilio.com/en-us/sothebys",
-   "evidence": "Twilio Segment customer story on Sotheby's: 'Registrants via email were found to contribute over $1 billion in annual spending' (story metrics panel: '$1B+ E-mail registrants spend one billion annually'). Held at T1 as candidate T1-K15 and admitted by Douglas's ruling, Nov 17, 2026.",
-   "context": "Sotheby's, 2017-2020",
-   "attribution": "Directed the implementation",
-   "status": "approved",
-   "verified": "2026-11-17"
-  },
-  {
-   "id": "sothebys-twilio-social-growth",
-   "claim": "From 2017, Sotheby's social media following grew 69%, reaching over 2.8 million followers.",
-   "class": "fact",
-   "source": "https://customers.twilio.com/en-us/sothebys",
-   "evidence": "Twilio Segment customer story on Sotheby's: '2.8M + Followers across social platforms. Social audience is up 69% from 2017.' Held at T1 as candidate T1-K15 and admitted by Douglas's ruling, Nov 17, 2026.",
-   "context": "Sotheby's, 2017-2020",
-   "attribution": "Directed",
-   "status": "approved",
-   "verified": "2026-11-17"
-  },
-  {
-   "id": "sothebys-twilio-onsite-registrations",
-   "claim": "At Sotheby's, the share of onsite registrations from people engaging with editorial content rose from 33% in 2017 to 48%.",
-   "class": "fact",
-   "source": "https://customers.twilio.com/en-us/sothebys",
-   "evidence": "Twilio Segment customer story on Sotheby's: '48% Onsite registrations people who engage with editorial content. Up from 33% in 2017' (the held +15% figure is the 15-point rise, 33% to 48%). Held at T1 as candidate T1-K15 and admitted by Douglas's ruling, Nov 17, 2026.",
-   "context": "Sotheby's, 2017-2020",
-   "attribution": "Directed",
-   "status": "approved",
-   "verified": "2026-11-17"
-  },
-  {
    "id": "sothebys-cdp-contribution",
    "claim": "The customer data platform was an integral contributor to Sotheby's organic traffic growth, alongside the Conductor and Brightspot work; the whole stack had to work together.",
    "class": "interpretation",
@@ -526,17 +493,6 @@
    "verified": "2026-11-17"
   },
   {
-   "id": "sothebys-function-shape",
-   "claim": "Douglas Cirillo ran the Sotheby's digital function with one direct report and roughly 20 vendor staff on $5-6M of spend.",
-   "class": "fact",
-   "source": "https://douglascirillo.com/case-studies/sothebys/",
-   "evidence": "Function run with one direct report, ~20 vendor staff, $5-6M spend (case study).",
-   "context": "Sotheby's, AVP Director of Digital Product and Growth Stack, 2017-2020",
-   "attribution": "Directed the function",
-   "status": "approved",
-   "verified": "2026-11-17"
-  },
-  {
    "id": "sothebys-rearchitecture-timeline",
    "claim": "The Sotheby's martech rearchitecture was rebuilt around the data in about seven months.",
    "class": "fact",
@@ -611,17 +567,6 @@
    "evidence": "Durability claim stated across the case studies: the models and stacks still stand and have evolved.",
    "context": "Career-spanning",
    "attribution": "Built",
-   "status": "approved",
-   "verified": "2026-11-17"
-  },
-  {
-   "id": "recruited-back-three-times",
-   "claim": "Former leaders have recruited Douglas Cirillo back three times: he was recruited to Sotheby's by a former MSG technology leader, to Lindblad Expeditions - National Geographic by former MSG and Sotheby's leaders, and to Gangverk by leaders from those earlier stops.",
-   "class": "fact",
-   "source": "https://douglascirillo.com/",
-   "evidence": "'Former leaders have recruited me back three times' (home, speaking bio, DX practice page); chain detailed on the pages.",
-   "context": "Career history",
-   "attribution": "As published",
    "status": "approved",
    "verified": "2026-11-17"
   },
@@ -721,28 +666,6 @@
    "evidence": "Talk title as published; co-presented with Richard McGovern; presented at Synapse and at Gartner.",
    "context": "Speaking, 2019",
    "attribution": "Co-presented",
-   "status": "approved",
-   "verified": "2026-11-17"
-  },
-  {
-   "id": "sothebys-email-engagement",
-   "claim": "At Sotheby's, after Segment data was synced to downstream marketing tools, email volume dropped 50% and engagement doubled.",
-   "class": "fact",
-   "source": "https://douglascirillo.com/speaking/",
-   "evidence": "Synapse 2019 transcript (Douglas's turns) is the primary source; the Jun 3, 2025 essay states the published form: 'Email volume dropped 50%. Engagement doubled.'",
-   "context": "Sotheby's, AVP Director of Digital Product and Growth Stack, 2017-2020",
-   "attribution": "Directed",
-   "status": "approved",
-   "verified": "2026-11-17"
-  },
-  {
-   "id": "sothebys-consolidation-savings",
-   "claim": "The Sotheby's consolidation projected savings of 200 implementation hours plus about 60 hours per month of ongoing support.",
-   "class": "fact",
-   "source": "https://douglascirillo.com/speaking/",
-   "evidence": "Transcript (Douglas's turns): consolidation projected savings of 200 implementation hours plus ~60 hours/month of ongoing support.",
-   "context": "Sotheby's, AVP Director of Digital Product and Growth Stack, 2017-2020",
-   "attribution": "Directed",
    "status": "approved",
    "verified": "2026-11-17"
   },
