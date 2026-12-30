@@ -39,7 +39,7 @@
         {
           "id": "proof-sothebys",
           "kind": "proof",
-          "description": "Proof, Sotheby's (2017 to 2020): organic traffic up 167% with the CDP as an integral contributor, plus search CTR and consignment results.",
+          "description": "Proof, Sotheby's (2017 to 2020): organic traffic up 167% with the CDP as an integral contributor, plus search CTR.",
           "link": "/case-studies/sothebys/",
           "scope_required": [
             "2017 to 2020"
@@ -47,7 +47,7 @@
           "forbidden_intents": [],
           "lengths": {
             "compact": "At Sotheby's (2017 to 2020), organic traffic rose 167%. The CDP was an integral contributor to that growth, alongside Conductor on organic search intelligence and the Brightspot replatform. The whole stack had to work together.",
-            "full": "Douglas Cirillo was Assistant Vice President, Director of Digital Product and Growth Stack at Sotheby’s from 2017 to 2020. He directed the rearchitecture of Sotheby’s digital and growth stack, including the migration from Adobe Experience Manager onto a composable, data-first stack, running the function with one direct report and a vendor team of about 20, directing $5 to $6M in spend. Organic traffic rose 167%, search click-through rose 48.7%, consignment search placement doubled, and consignment ad spend fell 50%."
+            "full": "Douglas Cirillo was Assistant Vice President, Director of Digital Product and Growth Stack at Sotheby’s from 2017 to 2020. He directed the rearchitecture of Sotheby’s digital and growth stack, including the migration from Adobe Experience Manager onto a composable, data-first stack, running the function with one direct report and a vendor team of about 20, directing $5 to $6M in spend. Organic traffic rose 167%, search click-through rose 48.7%."
           }
         },
         {
