@@ -124,18 +124,6 @@
    "verified": "2026-11-14"
   },
   {
-   "id": "sothebys-consignment",
-   "claim": "At Sotheby's, consignment search placement doubled and consignment ad spend fell 50%.",
-   "class": "fact",
-   "source": "https://douglascirillo.com/case-studies/sothebys/",
-   "anchor": "results-h",
-   "evidence": "Consignment search placement doubled, and consignment ad spend fell 50%.",
-   "context": "Sotheby's, 2017-2020",
-   "attribution": "Directed",
-   "status": "approved",
-   "verified": "2026-11-14"
-  },
-  {
    "id": "sothebys-sessions",
    "claim": "At Sotheby's, sessions rose 90% and unique visitors rose 119%.",
    "class": "fact",
