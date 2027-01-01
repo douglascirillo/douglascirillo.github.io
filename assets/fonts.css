@@ -154,7 +154,12 @@
    Gelasio, its metric clone) stands in for Newsreader; Arial (or
    Liberation Sans, Arial's metric clone) for Public Sans.
    size-adjust is measured per weight against the shipped faces;
-   the metric overrides follow the same proportions. */
+   the metric overrides follow the same proportions.
+   PF-2 (Jan 1, 2027): the Newsreader italic 500 fallback was
+   missing from the Phase 1 set; it is added below, its
+   size-adjust scaled from the italic 400 face by the target
+   faces' advance growth (0.563125 / 0.545452), with the metric
+   overrides following the same target/size-adjust proportions. */
 @font-face {
   font-family: 'Newsreader Fallback';
   font-style: normal;
@@ -173,6 +178,16 @@
   size-adjust: 89.58%;
   ascent-override: 82.02%;
   descent-override: 29.59%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Newsreader Fallback';
+  font-style: italic;
+  font-weight: 500;
+  src: local('Georgia Italic'), local('Georgia-Italic'), local('Gelasio-Italic');
+  size-adjust: 92.48%;
+  ascent-override: 79.48%;
+  descent-override: 28.66%;
   line-gap-override: 0%;
 }
 @font-face {
